@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "brbiomesmod:block/light_gray_planks",
-    "top": "brbiomesmod:block/light_gray_planks",
-    "side": "brbiomesmod:block/light_gray_planks"
-  }
-}
