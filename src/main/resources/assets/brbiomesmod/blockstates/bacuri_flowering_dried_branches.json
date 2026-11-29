@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "brbiomesmod:block/bacuri_flowering_dried_branches"
+      "model": "brbiomesmod:block/bacuri_flowering_branches"
     }
   }
 }

@@ -69,7 +69,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> WHITE_SILK_FLOSS_LEAVES = registerBlock("silk_floss_white_leaves",
             () -> new WhiteSilkFlossLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.WHITE_SILK_FLOSS_DRIED_BRANCHES));
-    public static final RegistryObject<Block> WHITE_SILK_FLOSS_DRIED_BRANCHES = registerBlock("silk_floss_white_dried_branches",
+    public static final RegistryObject<Block> WHITE_SILK_FLOSS_DRIED_BRANCHES = registerBlock("silk_floss_white_branches",
             () -> new WhiteSilkFlossDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.WHITE_SILK_FLOSS_FLOWERING_LEAVES));
     public static final RegistryObject<Block> WHITE_SILK_FLOSS_FLOWERING_LEAVES = registerBlock("silk_floss_white_flowering_leaves",
@@ -94,7 +94,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> PINK_SILK_FLOSS_FRUITING_LEAVES = registerBlock("silk_floss_pink_fruiting_leaves",
             () -> new PinkSilkFlossFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> PINK_SILK_FLOSS_DRIED_BRANCHES = registerBlock("silk_floss_pink_dried_branches",
+    public static final RegistryObject<Block> PINK_SILK_FLOSS_DRIED_BRANCHES = registerBlock("silk_floss_pink_branches",
             () -> new PinkSilkFlossDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
     public static final RegistryObject<Block> PINK_SILK_FLOSS_SAPLING = registerBlock("silk_floss_pink_sapling",
@@ -112,7 +112,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> KAPOK_FRUITING_LEAVES = registerBlock("kapok_fruiting_leaves",
             () -> new KapokFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.KAPOK_DRIED_BRANCHES));
-    public static final RegistryObject<Block> KAPOK_DRIED_BRANCHES = registerBlock("kapok_dried_branches",
+    public static final RegistryObject<Block> KAPOK_DRIED_BRANCHES = registerBlock("kapok_branches",
             () -> new KapokDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.KAPOK_LEAVES));
     public static final RegistryObject<Block> KAPOK_SAPLING = registerBlock("kapok_sapling",
@@ -262,7 +262,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> BRAZILLIAN_ROSEWOOD_LEAVES = registerBlock("brazillian_rosewood_leaves",
             () -> new BrazillianRosewoodLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BRAZILLIAN_ROSEWOOD_DRIED_BRANCHES));
-    public static final RegistryObject<Block> BRAZILLIAN_ROSEWOOD_DRIED_BRANCHES = registerBlock("brazillian_rosewood_dried_branches",
+    public static final RegistryObject<Block> BRAZILLIAN_ROSEWOOD_DRIED_BRANCHES = registerBlock("brazillian_rosewood_branches",
             () -> new BrazillianRosewoodDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BRAZILLIAN_ROSEWOOD_BLOSSOM));
     public static final RegistryObject<Block> BRAZILLIAN_ROSEWOOD_BLOSSOM = registerBlock("brazillian_rosewood_flowering_leaves",
@@ -334,7 +334,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> UMBU_LEAVES = registerBlock("umbu_leaves",
             () -> new UmbuLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> UMBU_DRIED_BRANCHES = registerBlock("umbu_dried_branches",
+    public static final RegistryObject<Block> UMBU_DRIED_BRANCHES = registerBlock("umbu_branches",
             () -> new UmbuDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.UMBU_BLOSSOM));
     public static final RegistryObject<Block> UMBU_BLOSSOM = registerBlock("umbu_blossom",
@@ -366,7 +366,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> SAPUCAIA_LEAVES = registerBlock("sapucaia_leaves",
             () -> new SapucaiaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> SAPUCAIA_DRIED_BRANCHES = registerBlock("sapucaia_dried_branches",
+    public static final RegistryObject<Block> SAPUCAIA_DRIED_BRANCHES = registerBlock("sapucaia_branches",
             () -> new SapucaiaDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.SAPUCAIA_FLOWERING_LEAVES));
     public static final RegistryObject<Block> SAPUCAIA_FLOWERING_LEAVES = registerBlock("sapucaia_flowering_leaves",
@@ -477,13 +477,13 @@ public class TreesGroup {
     public static final RegistryObject<Block> WOLF_APPLE_FRUITING_LEAVES = registerBlock("wolf_apple_fruiting_leaves",
             () -> new WolfAppleFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> WOLF_APPLE_DRIED_BRANCHES = registerBlock("wolf_apple_dried_branches",
+    public static final RegistryObject<Block> WOLF_APPLE_DRIED_BRANCHES = registerBlock("wolf_apple_branches",
             () -> new WolfAppleDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> WOLF_APPLE_FLOWERING_DRIED_BRANCHES = registerBlock("wolf_apple_flowering_dried_branches",
+    public static final RegistryObject<Block> WOLF_APPLE_FLOWERING_DRIED_BRANCHES = registerBlock("wolf_apple_flowering_branches",
             () -> new WolfAppleFloweringDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> WOLF_APPLE_FRUITING_DRIED_BRANCHES = registerBlock("wolf_apple_fruiting_dried_branches",
+    public static final RegistryObject<Block> WOLF_APPLE_FRUITING_DRIED_BRANCHES = registerBlock("wolf_apple_fruiting_branches",
             () -> new WolfAppleFruitingDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
     public static final RegistryObject<Block> WOLF_APPLE_SAPLING = registerBlock("wolf_apple_sapling",
@@ -498,7 +498,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> BLACK_JUREMA_LEAVES = registerBlock("black_jurema_leaves",
             () -> new BlackJuremaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BLACK_JUREMA_DRIED_BRANCHES));
-    public static final RegistryObject<Block> BLACK_JUREMA_DRIED_BRANCHES = registerBlock("black_jurema_dried_branches",
+    public static final RegistryObject<Block> BLACK_JUREMA_DRIED_BRANCHES = registerBlock("black_jurema_branches",
             () -> new BlackJuremaDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BLACK_JUREMA_LEAVES));
     public static final RegistryObject<Block> BLACK_JUREMA_SAPLING = registerBlock("black_jurema_sapling",
@@ -626,7 +626,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> MANGABA_FRUITING_LEAVES = registerBlock("mangaba_fruiting_leaves",
             () -> new MangabaFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.MANGABA_LEAVES));
-    public static final RegistryObject<Block> MANGABA_DRIED_BRANCHES = registerBlock("mangaba_dried_branches",
+    public static final RegistryObject<Block> MANGABA_DRIED_BRANCHES = registerBlock("mangaba_branches",
             () -> new MangabaDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.MANGABA_LEAVES));
     public static final RegistryObject<Block> MANGABA_SAPLING = registerBlock("mangaba_sapling",
@@ -650,7 +650,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> MONKEY_CAJARANA_LEAVES = registerBlock("monkey_cajarana_leaves",
             () -> new MonkeyCajaranaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> MONKEY_CAJARANA_DRIED_BRANCHES = registerBlock("monkey_cajarana_dried_branches",
+    public static final RegistryObject<Block> MONKEY_CAJARANA_DRIED_BRANCHES = registerBlock("monkey_cajarana_branches",
             () -> new MonkeyCajaranaDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.MONKEY_CAJARANA_YOUNG_LEAVES));
 
@@ -671,7 +671,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> BALSA_LEAVES = registerBlock("balsa_leaves",
             () -> new BalsaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BALSA_DRIED_BRANCHES));
-    public static final RegistryObject<Block> BALSA_DRIED_BRANCHES = registerBlock("balsa_dried_branches",
+    public static final RegistryObject<Block> BALSA_DRIED_BRANCHES = registerBlock("balsa_branches",
             () -> new BalsaDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BALSA_LEAVES));
     public static final RegistryObject<Block> BALSA_SAPLING = registerBlock("balsa_sapling",
@@ -736,7 +736,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> BRAZILNUT_LEAVES = registerBlock("brazilnut_leaves",
             () -> new BrazilnutLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE))); //leaf sheed in dry season, fruiting in wet season
-    public static final RegistryObject<Block> BRAZILNUT_DRIED_BRANCHES = registerBlock("brazilnut_dried_branches",
+    public static final RegistryObject<Block> BRAZILNUT_DRIED_BRANCHES = registerBlock("brazilnut_branches",
             () -> new BrazilnutDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BRAZILNUT_LEAVES));
     public static final RegistryObject<Block> BRAZILNUT_FRUITING_LEAVES = registerBlock("brazilnut_fruiting_leaves",
@@ -769,10 +769,10 @@ public class TreesGroup {
     public static final RegistryObject<Block> BACURI_LEAVES = registerBlock("bacuri_leaves",
             () -> new BacuriLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> BACURI_DRIED_BRANCHES = registerBlock("bacuri_dried_branches",
+    public static final RegistryObject<Block> BACURI_DRIED_BRANCHES = registerBlock("bacuri_branches",
             () -> new BacuriDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BACURI_LEAVES));
-    public static final RegistryObject<Block> BACURI_FLOWERING_DRIED_BRANCHES = registerBlock("bacuri_flowering_dried_branches",
+    public static final RegistryObject<Block> BACURI_FLOWERING_DRIED_BRANCHES = registerBlock("bacuri_flowering_branches",
             () -> new BacuriFloweringDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BACURI_FRUITING_LEAVES));
     public static final RegistryObject<Block> BACURI_FLOWERING_LEAVES = registerBlock("bacuri_flowering_leaves",
@@ -813,7 +813,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> SOMBREIRO_LEAVES = registerBlock("sombreiro_leaves",
             () -> new SombreiroLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.SOMBREIRO_DRIED_BRANCHES));
-    public static final RegistryObject<Block> SOMBREIRO_DRIED_BRANCHES = registerBlock("sombreiro_dried_branches",
+    public static final RegistryObject<Block> SOMBREIRO_DRIED_BRANCHES = registerBlock("sombreiro_branches",
             () -> new SombreiroDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.SOMBREIRO_LEAVES));
     public static final RegistryObject<Block> SOMBREIRO_SAPLING = registerBlock("sombreiro_sapling",
@@ -843,7 +843,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> JENIPAPO_LEAVES = registerBlock("jenipapo_leaves",
             () -> new JenipapoLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> JENIPAPO_DRIED_BRANCHES = registerBlock("jenipapo_dried_branches",
+    public static final RegistryObject<Block> JENIPAPO_DRIED_BRANCHES = registerBlock("jenipapo_branches",
             () -> new JenipapoDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.JENIPAPO_LEAVES));
     public static final RegistryObject<Block> JENIPAPO_FLOWERING_LEAVES = registerBlock("jenipapo_flowering_leaves",
@@ -852,7 +852,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> JENIPAPO_FRUITING_LEAVES = registerBlock("jenipapo_fruiting_leaves",
             () -> new JenipapoFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> JENIPAPO_FRUITING_DRIED_BRANCHES = registerBlock("jenipapo_fruiting_dried_branches",
+    public static final RegistryObject<Block> JENIPAPO_FRUITING_DRIED_BRANCHES = registerBlock("jenipapo_fruiting_branches",
             () -> new JenipapoFruitingDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.JENIPAPO_LEAVES));
     public static final RegistryObject<Block> JENIPAPO_SAPLING = registerBlock("jenipapo_sapling",
@@ -871,7 +871,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> GUAPURUVU_LEAVES = registerBlock("guapuruvu_leaves",
             () -> new GuapuruvuLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.GUAPURUVU_DRIED_BRANCHES));
-    public static final RegistryObject<Block> GUAPURUVU_DRIED_BRANCHES = registerBlock("guapuruvu_dried_branches",
+    public static final RegistryObject<Block> GUAPURUVU_DRIED_BRANCHES = registerBlock("guapuruvu_branches",
             () -> new GuapuruvuDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.GUAPURUVU_BLOSSOM));
     public static final RegistryObject<Block> GUAPURUVU_BLOSSOM = registerBlock("guapuruvu_blossom",
@@ -894,7 +894,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> YELLOW_MOMBIN_FRUITING_LEAVES = registerBlock("yellow_mombin_fruiting_leaves",
             () -> new YellowMombinFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.YELLOW_MOMBIN_LEAVES));
-    public static final RegistryObject<Block> YELLOW_MOMBIN_DRIED_BRANCHES = registerBlock("yellow_mombin_dried_branches",
+    public static final RegistryObject<Block> YELLOW_MOMBIN_DRIED_BRANCHES = registerBlock("yellow_mombin_branches",
             () -> new YellowMombinDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.YELLOW_MOMBIN_LEAVES));
     public static final RegistryObject<Block> YELLOW_MOMBIN_SAPLING = registerBlock("yellow_mombin_sapling",
@@ -913,7 +913,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> PEQUI_LEAVES = registerBlock("pequi_leaves",
             () -> new PequiLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.PEQUI_DRIED_BRANCHES));
-    public static final RegistryObject<Block> PEQUI_DRIED_BRANCHES = registerBlock("pequi_dried_branches",
+    public static final RegistryObject<Block> PEQUI_DRIED_BRANCHES = registerBlock("pequi_branches",
             () -> new PequiDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.PEQUI_FLOWERING_LEAVES));
     public static final RegistryObject<Block> PEQUI_FLOWERING_LEAVES = registerBlock("pequi_flowering_leaves",
@@ -965,7 +965,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> SANDBOX_TREE_LEAVES = registerBlock("sandbox_tree_leaves",
             () -> new SandboxTreeLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.SANDBOX_TREE_DRIED_BRANCHES));
-    public static final RegistryObject<Block> SANDBOX_TREE_DRIED_BRANCHES = registerBlock("sandbox_tree_dried_branches",
+    public static final RegistryObject<Block> SANDBOX_TREE_DRIED_BRANCHES = registerBlock("sandbox_tree_branches",
             () -> new SandboxTreeDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.SANDBOX_TREE_LEAVES));
     public static final RegistryObject<Block> SANDBOX_TREE_SAPLING = registerBlock("sandbox_tree_sapling",
@@ -980,7 +980,7 @@ public class TreesGroup {
             ModLogs::new);
     public static final RegistryObject<Block> CANNONBALL_TREE_LEAVES = registerBlock("cannonball_tree_leaves",
             ModLeaves::new);
-    public static final RegistryObject<Block> CANNONBALL_TREE_DRIED_BRANCHES = registerBlock("cannonball_tree_dried_branches",
+    public static final RegistryObject<Block> CANNONBALL_TREE_DRIED_BRANCHES = registerBlock("cannonball_tree_branches",
             ModLeaves::new);
     public static final RegistryObject<Block> CANNONBALL_TREE_TRUNK_BRANCHES = registerBlock("cannonball_tree_trunk_branches",
             CannonballTreeTrunkBranches::new);
@@ -1051,7 +1051,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> BRAZILLIAN_TIGERWOOD_FALL_LEAVES = registerBlock("brazillian_tigerwood_fall_leaves",
             () -> new BrazillianTigerwoodFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BRAZILLIAN_TIGERWOOD_BRANCHES));
-    public static final RegistryObject<Block> BRAZILLIAN_TIGERWOOD_BRANCHES = registerBlock("brazillian_tigerwood_dried_branches",
+    public static final RegistryObject<Block> BRAZILLIAN_TIGERWOOD_BRANCHES = registerBlock("brazillian_tigerwood_branches",
             () -> new BrazillianTigerwoodBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.BRAZILLIAN_TIGERWOOD_LEAVES));
     public static final RegistryObject<Block> BRAZILLIAN_TIGERWOOD_SAPLING = registerBlock("brazillian_tigerwood_sapling",
@@ -1202,7 +1202,7 @@ public class TreesGroup {
     public static final RegistryObject<Block> CAGAITA_LEAVES = registerBlock("cagaita_leaves",
             () -> new CagaitaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.CAGAITA_DRIED_BRANCHES));
-    public static final RegistryObject<Block> CAGAITA_DRIED_BRANCHES = registerBlock("cagaita_dried_branches",
+    public static final RegistryObject<Block> CAGAITA_DRIED_BRANCHES = registerBlock("cagaita_branches",
             () -> new CagaitaDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.CAGAITA_BUDDING_LEAVES));
     public static final RegistryObject<Block> CAGAITA_BUDDING_LEAVES = registerBlock("cagaita_budding_leaves",

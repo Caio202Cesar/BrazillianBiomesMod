@@ -2,7 +2,7 @@
   "variants":{
     "":
       {
-        "model": "brbiomesmod:block/brazillian_tigerwood_dried_branches"
+        "model": "brbiomesmod:block/brazillian_tigerwood_branches"
       }
   }
 }

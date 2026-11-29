@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "brbiomesmod:block/ipe_dried_branches"
+      "model": "brbiomesmod:block/ipe_branches"
     }
   }
 }

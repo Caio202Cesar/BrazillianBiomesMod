@@ -1,7 +1,7 @@
 {
   "variants":{
     "":
-      {"model": "brbiomesmod:block/brazilnut_dried_branches"}
+      {"model": "brbiomesmod:block/brazilnut_branches"}
   }
 }
 

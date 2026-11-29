@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "brbiomesmod:block/yellow_mombin_dried_branches"
+      "model": "brbiomesmod:block/yellow_mombin_branches"
     }
   }
 }
