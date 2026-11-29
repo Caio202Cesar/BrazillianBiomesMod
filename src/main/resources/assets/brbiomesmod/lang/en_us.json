@@ -237,6 +237,7 @@
   "block.brbiomesmod.kapok_fruiting_leaves": "Kapok Fruiting Branches",
   "block.brbiomesmod.kapok_log": "Kapok Log",
   "block.brbiomesmod.kapok_sapling": "Kapok Sapling",
+
   "block.brbiomesmod.lophantera_fence": "Lophantera Fence",
   "block.brbiomesmod.lophantera_fence_gate": "Lophantera Fence Gate",
   "block.brbiomesmod.lophantera_leaves": "Lophantera Leaves",
@@ -247,17 +248,14 @@
   "block.brbiomesmod.lophantera_planks": "Lophantera Planks",
   "block.brbiomesmod.lophantera_stairs": "Lophantera Stairs",
   "block.brbiomesmod.lophantera_wood": "Lophantera Wood",
-  "block.brbiomesmod.manaca_da_serra_fence": "Manaca-da-serra Fence",
-  "block.brbiomesmod.manaca_da_serra_fence_gate": "Manaca-da-serra Fence Gate",
+
   "block.brbiomesmod.manaca_da_serra_leaves": "Manaca-da-serra Leaves",
   "block.brbiomesmod.manaca_da_serra_log": "Manaca-da-serra Log",
-  "block.brbiomesmod.stripped_manaca_da_serra_log": "Stripped Manaca-da-serra Log",
-  "block.brbiomesmod.stripped_manaca_da_serra_wood": "Stripped Manaca-da-serra Wood",
-  "block.brbiomesmod.manaca_da_serra_planks": "Manaca-da-serra Planks",
-  "block.brbiomesmod.manaca_da_serra_stairs": "Manaca-da-serra Stairs",
   "block.brbiomesmod.manaca_da_serra_sapling": "Manaca-da-serra Sapling",
   "block.brbiomesmod.manaca_da_serra_wood": "Manaca-da-serra Wood",
+
   "block.brbiomesmod.mandevilla_coccinea": "Mandevilla coccinea",
+
   "block.brbiomesmod.mangaba_fence": "Mangaba Fence",
   "block.brbiomesmod.mangaba_fence_gate": "Mangaba Fence Gate",
   "block.brbiomesmod.mangaba_leaves": "Mangaba Leaves",
@@ -271,6 +269,7 @@
   "block.brbiomesmod.mangaba_stairs": "Mangaba Stairs",
   "block.brbiomesmod.mangaba_sapling": "Mangaba Sapling",
   "block.brbiomesmod.mangaba_wood": "Mangaba Wood",
+
   "block.brbiomesmod.monkey_cajarana_fence": "Monkey Cajarana Fence",
   "block.brbiomesmod.monkey_cajarana_fence_gate": "Monkey Cajarana Fence Gate",
   "block.brbiomesmod.monkey_cajarana_leaves": "Monkey Cajarana Leaves",
@@ -284,15 +283,19 @@
   "block.brbiomesmod.monkey_cajarana_stairs": "Monkey Cajarana Stairs",
   "block.brbiomesmod.monkey_cajarana_sapling": "Monkey Cajarana Sapling",
   "block.brbiomesmod.monkey_cajarana_wood": "Monkey Cajarana Wood",
+
   "block.brbiomesmod.parana_pine_leaves": "Parana Pine Leaves",
   "block.brbiomesmod.parana_pine_fruiting_leaves": "Parana Pine Fruiting Leaves",
   "block.brbiomesmod.parana_pine_sapling": "Parana Pine Sapling",
+
   "block.brbiomesmod.peruvian_pepper_leaves": "Peruvian Pepper Leaves",
   "block.brbiomesmod.peruvian_pepper_sapling": "Peruvian Pepper Sapling",
+
   "block.brbiomesmod.pink_ipe_leaves": "Pink Ipe Leaves",
-  "block.brbiomesmod.pink_ipe_fall_leaves": "Pink Ipe Dried Branches",
+  "block.brbiomesmod.pink_ipe_branches": "Pink Ipe Branches",
   "block.brbiomesmod.pink_ipe_blossom": "Pink Ipe Blossom",
   "block.brbiomesmod.pink_ipe_sapling": "Pink Ipe Sapling",
+
   "block.brbiomesmod.pink_peroba_fence": "Pink Peroba Fence",
   "block.brbiomesmod.pink_peroba_fence_gate": "Pink Peroba Fence Gate",
   "block.brbiomesmod.pink_peroba_leaves": "Pink Peroba Leaves",
@@ -302,6 +305,7 @@
   "block.brbiomesmod.stripped_pink_peroba_wood": "Stripped Pink Peroba Wood",
   "block.brbiomesmod.pink_peroba_stairs": "Pink Peroba Stairs",
   "block.brbiomesmod.pink_peroba_sapling": "Pink Peroba Sapling",
+
   "block.brbiomesmod.pitanga_black_leaves": "Black Pitanga Leaves",
   "block.brbiomesmod.pitanga_black_winter_leaves": "Black Pitanga Leaves",
   "block.brbiomesmod.pitanga_black_winter_flowering_leaves": "Black Pitanga Flowering Leaves",
@@ -313,8 +317,9 @@
   "block.brbiomesmod.pitanga_flowering_leaves": "Pitanga Flowering Leaves",
   "block.brbiomesmod.pitanga_fruiting_leaves": "Pitanga Fruiting Leaves",
   "block.brbiomesmod.pitanga_sapling": "Pitanga Sapling",
+
   "block.brbiomesmod.purple_ipe_leaves": "Purple Ipe Leaves",
-  "block.brbiomesmod.purple_ipe_fall_leaves": "Purple Ipe Dried Branches",
+  "block.brbiomesmod.purple_ipe_branches": "Purple Ipe Branches",
   "block.brbiomesmod.purple_ipe_blossom": "Purple Ipe Blossom",
   "block.brbiomesmod.purple_ipe_sapling": "Purple Ipe Sapling",
   "block.brbiomesmod.rio_grande_cherry_leaves": "Rio Grande Cherry Leaves",
