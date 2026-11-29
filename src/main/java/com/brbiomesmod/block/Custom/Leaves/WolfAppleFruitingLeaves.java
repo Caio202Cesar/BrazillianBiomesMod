@@ -48,7 +48,7 @@ public class WolfAppleFruitingLeaves extends LeavesBlock implements IForgeSheara
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_FRUITING_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_FRUITING_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -56,7 +56,7 @@ public class WolfAppleFruitingLeaves extends LeavesBlock implements IForgeSheara
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_FRUITING_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_FRUITING_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -65,7 +65,7 @@ public class WolfAppleFruitingLeaves extends LeavesBlock implements IForgeSheara
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_FRUITING_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_FRUITING_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -73,7 +73,7 @@ public class WolfAppleFruitingLeaves extends LeavesBlock implements IForgeSheara
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_FRUITING_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_FRUITING_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 

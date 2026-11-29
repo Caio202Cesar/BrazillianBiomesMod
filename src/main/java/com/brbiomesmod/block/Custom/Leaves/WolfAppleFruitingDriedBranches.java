@@ -89,7 +89,7 @@ public class WolfAppleFruitingDriedBranches extends LeavesBlock implements IForg
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }
@@ -105,7 +105,7 @@ public class WolfAppleFruitingDriedBranches extends LeavesBlock implements IForg
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_DRIED_BRANCHES.get().getDefaultState());
+            worldIn.setBlockState(pos, TreesGroup.WOLF_APPLE_BRANCHES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

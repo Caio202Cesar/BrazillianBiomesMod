@@ -39,7 +39,7 @@ public class BrazilnutLeaves extends LeavesBlock implements IForgeShearable {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.BRAZILNUT_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.BRAZILNUT_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -47,7 +47,7 @@ public class BrazilnutLeaves extends LeavesBlock implements IForgeShearable {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.BRAZILNUT_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.BRAZILNUT_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 

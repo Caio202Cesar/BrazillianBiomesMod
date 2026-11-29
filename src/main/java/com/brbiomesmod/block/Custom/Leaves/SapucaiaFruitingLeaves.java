@@ -56,7 +56,7 @@ public class SapucaiaFruitingLeaves extends LeavesBlock implements IForgeShearab
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.SAPUCAIA_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.SAPUCAIA_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 

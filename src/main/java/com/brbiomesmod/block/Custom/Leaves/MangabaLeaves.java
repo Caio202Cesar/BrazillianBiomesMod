@@ -46,7 +46,7 @@ public class MangabaLeaves extends LeavesBlock implements IForgeShearable {
 
             worldIn.setBlockState(
                     pos,
-                    TreesGroup.MANGABA_DRIED_BRANCHES.get()
+                    TreesGroup.MANGABA_BRANCHES.get()
                             .getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance)
                             .with(LeavesBlock.PERSISTENT, persistent),
@@ -63,7 +63,7 @@ public class MangabaLeaves extends LeavesBlock implements IForgeShearable {
 
             worldIn.setBlockState(
                     pos,
-                    TreesGroup.MANGABA_DRIED_BRANCHES.get()
+                    TreesGroup.MANGABA_BRANCHES.get()
                             .getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance)
                             .with(LeavesBlock.PERSISTENT, persistent),

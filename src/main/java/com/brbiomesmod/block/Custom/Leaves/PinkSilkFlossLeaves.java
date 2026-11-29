@@ -48,7 +48,7 @@ public class PinkSilkFlossLeaves extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.PINK_SILK_FLOSS_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.PINK_SILK_FLOSS_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -73,7 +73,7 @@ public class PinkSilkFlossLeaves extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
             //Peak dry season = Drying and fruit releasing season (real life WINTER equivalent)
-            worldIn.setBlockState(pos, TreesGroup.PINK_SILK_FLOSS_DRIED_BRANCHES.get()
+            worldIn.setBlockState(pos, TreesGroup.PINK_SILK_FLOSS_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }
