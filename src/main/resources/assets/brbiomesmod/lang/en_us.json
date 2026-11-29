@@ -555,31 +555,29 @@
   "block.brbiomesmod.babassu_log": "Babassu Log",
   "block.brbiomesmod.babassu_leaves": "Babassu Leaves",
   "block.brbiomesmod.babassu_sapling": "Babassu Sapling",
+
+  "block.brbiomesmod.brazillian_tigerwood_log": "Brazillian Tigerwood Log",
+  "block.brbiomesmod.stripped_brazillian_tigerwood_log": "Stripped Brazillian Tigerwood Log",
+  "block.brbiomesmod.brazillian_tigerwood_wood": "Brazillian Tigerwood Wood",
+  "block.brbiomesmod.stripped_brazillian_tigerwood_wood": "Stripped Brazillian Tigerwood Wood",
+  "block.brbiomesmod.brazillian_tigerwood_planks": "Brazillian Tigerwood Planks",
   "block.brbiomesmod.brazillian_tigerwood_branches": "Brazillian Tigerwood Branches",
   "block.brbiomesmod.brazillian_tigerwood_fall_leaves": "Brazillian Tigerwood Leaves",
   "block.brbiomesmod.brazillian_tigerwood_leaves": "Brazillian Tigerwood Leaves",
-  "block.brbiomesmod.brazillian_tigerwood_log": "Brazillian Tigerwood Log",
-  "block.brbiomesmod.stripped_brazillian_tigerwood_log": "Stripped Brazillian Tigerwood Log",
-  "block.brbiomesmod.stripped_brazillian_tigerwood_wood": "Stripped Brazillian Tigerwood Wood",
   "block.brbiomesmod.brazillian_tigerwood_sapling": "Brazillian Tigerwood Sapling",
+
   "block.brbiomesmod.oiticica_leaves": "Oiticica Leaves",
   "block.brbiomesmod.oiticica_sapling": "Oiticica Sapling",
   "block.brbiomesmod.oiti_log": "Oiti Log",
-  "block.brbiomesmod.stripped_oiti_log": "Stripped Oiti Log",
   "block.brbiomesmod.oiti_wood": "Oiti Wood",
-  "block.brbiomesmod.stripped_oiti_wood": "Stripped Oiti Wood",
-  "block.brbiomesmod.oiti_planks": "Oiti Planks",
+
   "block.brbiomesmod.podocarpus_lambertii_leaves": "podocarpus lambertii Leaves",
   "block.brbiomesmod.podocarpus_lambertii_sapling": "podocarpus lambertii Sapling",
-  "block.brbiomesmod.podocarpus_lambertii_log": "Podocarpus lambertii Log",
-  "block.brbiomesmod.stripped_podocarpus_lambertii_log": "Stripped Podocarpus lambertii Log",
-  "block.brbiomesmod.podocarpus_lambertii_wood": "Podocarpus lambertii Wood",
-  "block.brbiomesmod.stripped_podocarpus_lambertii_wood": "Stripped Podocarpus lambertii Wood",
 
   "block.brbiomesmod.jenipapo_wood": "Jenipapo Wood",
-  "block.brbiomesmod.podocarpus_lambertii_planks": "podocarpus lambertii Planks",
-  "block.brbiomesmod.brazillian_tigerwood_wood": "Brazillian Tigerwood Wood",
-  "block.brbiomesmod.brazillian_tigerwood_planks": "Brazillian Tigerwood Planks",
+
+
+
   "block.brbiomesmod.purpleheart_wood": "Purpleheart Wood",
 
   "biome.brbiomesmod.caatinga_shrubland": "Caatinga",
