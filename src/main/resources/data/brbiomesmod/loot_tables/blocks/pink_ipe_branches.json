@@ -35,7 +35,7 @@
                   ]
                 }
               ],
-              "name": "brbiomesmod:apricot_ipe_fall_leaves"
+              "name": "brbiomesmod:pink_ipe_branches"
             },
             {
               "type": "minecraft:item",
@@ -54,7 +54,7 @@
                   ]
                 }
               ],
-              "name": "brbiomesmod:apricot_ipe_sapling"
+              "name": "brbiomesmod:pink_ipe_sapling"
             }
           ]
         }

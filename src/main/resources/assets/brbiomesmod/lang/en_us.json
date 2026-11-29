@@ -1,26 +1,22 @@
 {
-  "block.brbiomesmod.acai_bunch": "Acai Bunch",
-  "block.brbiomesmod.algarrobillo_fence": "Algarrobillo Fence",
-  "block.brbiomesmod.algarrobillo_fence_gate": "Algarrobillo Fence Gate",
-  "block.brbiomesmod.algarrobillo_log": "Algarrobillo Log",
-  "block.brbiomesmod.stripped_algarrobillo_log": "Stripped Algarrobillo Log",
-  "block.brbiomesmod.algarrobillo_slab": "Algarrobillo Slab",
-  "block.brbiomesmod.algarrobillo_wood": "Algarrobillo Wood",
-  "block.brbiomesmod.stripped_algarrobillo_wood": "Stripped Algarrobillo Wood",
-  "block.brbiomesmod.algarrobillo_leaves": "Algarrobillo Leaves",
-  "block.brbiomesmod.algarrobillo_branches": "Algarrobillo Branches",
-  "block.brbiomesmod.algarrobillo_planks": "Algarrobillo Planks",
-  "block.brbiomesmod.algarrobillo_stairs": "Algarrobillo Stairs",
-  "block.brbiomesmod.algarrobillo_sapling": "Algarrobillo Sapling",
   "block.brbiomesmod.angel_trumpet_white": "White Angel's Trumpet Plant",
   "block.brbiomesmod.angel_trumpet_pink": "Pink Angel's Trumpet Plant",
   "block.brbiomesmod.angel_trumpet_yellow": "Yellow Angel's Trumpet Plant",
   "block.brbiomesmod.angel_trumpet_salmon": "Salmon Angel's Trumpet Plant",
   "block.brbiomesmod.angel_trumpet_orange": "Orange Angel's Trumpet Plant",
+
+  "block.brbiomesmod.acai_bunch": "Acai Bunch",
+
+  "block.brbiomesmod.algarrobillo_leaves": "Algarrobillo Leaves",
+  "block.brbiomesmod.algarrobillo_branches": "Algarrobillo Branches",
+  "block.brbiomesmod.algarrobillo_sapling": "Algarrobillo Sapling",
+
+
   "block.brbiomesmod.apricot_ipe_blossom": "Apricot Ipe Blossom",
-  "block.brbiomesmod.apricot_ipe_leaves": "Apricot Ipe Leaves",
   "block.brbiomesmod.apricot_ipe_fall_leaves": "Apricot Ipe Dried Branches",
+  "block.brbiomesmod.apricot_ipe_leaves": "Apricot Ipe Leaves",
   "block.brbiomesmod.apricot_ipe_sapling": "Apricot Ipe Sapling",
+
   "block.brbiomesmod.aspilia_montevidensis": "Aspilia Montevidensis",
   "block.brbiomesmod.bacuri_fence": "Bacuri Fence",
   "block.brbiomesmod.bacuri_fence_gate": "Bacuri Fence Gate",
