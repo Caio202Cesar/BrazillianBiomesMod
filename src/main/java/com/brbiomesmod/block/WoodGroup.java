@@ -186,13 +186,6 @@ public class WoodGroup {
             ModLogs::new);
 
 
-    /// Brazillian Rosewood
-    public static final RegistryObject<Block> BRAZILLIAN_ROSEWOOD_LOG = registerBlock("brazillian_rosewood_log",
-            ModLogs::new);
-    public static final RegistryObject<Block> STRIPPED_BRAZILLIAN_ROSEWOOD_LOG = registerBlock("stripped_brazillian_rosewood_log",
-            ModLogs::new);
-
-
     /// Cecropia
     public static final RegistryObject<Block> CECROPIA_LOG = registerBlock("cecropia_log",
             ModLogs::new);
@@ -203,18 +196,24 @@ public class WoodGroup {
     /// Açoita-cavalo
     public static final RegistryObject<Block> ACOITA_CAVALO_LOG = registerBlock("acoita_cavalo_log",
             ModLogs::new);
+    public static final RegistryObject<Block> STRIPPED_ACOITA_CAVALO_LOG = registerBlock("stripped_acoita_cavalo_log",
+            ModLogs::new);
     public static final RegistryObject<Block> ACOITA_CAVALO_WOOD = registerBlock("acoita_cavalo_wood",
             ModLogs::new);
-    public static final RegistryObject<Block> SOMBREIRO_SLAB = registerBlock("sombreiro_slab",
+    public static final RegistryObject<Block> STRIPPED_ACOITA_CAVALO_WOOD = registerBlock("stripped_acoita_cavalo_wood",
+            ModLogs::new);
+    public static final RegistryObject<Block> ACOITA_CAVALO_PLANKS = registerBlock("acoita_cavalo_planks",
+            ModPlanks::new);
+    public static final RegistryObject<Block> ACOITA_CAVALO_SLAB = registerBlock("acoita_cavalo_slab",
             () -> new SlabBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
                     .hardnessAndResistance(3f)));
-    public static final RegistryObject<Block> SOMBREIRO_STAIRS = registerBlock("sombreiro_stairs",
-            () -> new StairsBlock(() -> SOMBREIRO_PLANKS.get().getDefaultState(), AbstractBlock.Properties.create(Material.WOOD)
+    public static final RegistryObject<Block> ACOITA_CAVALO_STAIRS = registerBlock("acoita_cavalo_stairs",
+            () -> new StairsBlock(() -> ACOITA_CAVALO_PLANKS.get().getDefaultState(), AbstractBlock.Properties.create(Material.WOOD)
                     .harvestLevel(1).harvestTool(ToolType.AXE)));
-    public static final RegistryObject<Block> SOMBREIRO_FENCE = registerBlock("sombreiro_fence",
+    public static final RegistryObject<Block> ACOITA_CAVALO_FENCE = registerBlock("acoita_cavalo_fence",
             () -> new FenceBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
                     .hardnessAndResistance(3f)));
-    public static final RegistryObject<Block> SOMBREIRO_FENCE_GATE = registerBlock("sombreiro_fence_gate",
+    public static final RegistryObject<Block> ACOITA_CAVALO_FENCE_GATE = registerBlock("acoita_cavalo_fence_gate",
             () -> new FenceGateBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
                     .hardnessAndResistance(3f)));
 
@@ -397,6 +396,10 @@ public class WoodGroup {
 
 
     /// Brazillian Rosewood
+    public static final RegistryObject<Block> BRAZILLIAN_ROSEWOOD_LOG = registerBlock("brazillian_rosewood_log",
+            ModLogs::new);
+    public static final RegistryObject<Block> STRIPPED_BRAZILLIAN_ROSEWOOD_LOG = registerBlock("stripped_brazillian_rosewood_log",
+            ModLogs::new);
     public static final RegistryObject<Block> BRAZILLIAN_ROSEWOOD_WOOD = registerBlock("brazillian_rosewood_wood",
             ModLogs::new);
     public static final RegistryObject<Block> STRIPPED_BRAZILLIAN_ROSEWOOD_WOOD = registerBlock("stripped_brazillian_rosewood_wood",
