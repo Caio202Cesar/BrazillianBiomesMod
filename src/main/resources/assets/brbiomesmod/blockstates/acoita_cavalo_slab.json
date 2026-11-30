@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "brbiomesmod:block/acoita_cavalo_slab"
+    },
+    "type=double": {
+      "model": "brbiomesmod:block/acoita_cavalo_planks"
+    },
+    "type=top": {
+      "model": "brbiomesmod:block/acoita_cavalo_slab_top"
+    }
+  }
+}

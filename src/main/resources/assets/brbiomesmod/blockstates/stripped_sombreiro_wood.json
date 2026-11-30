@@ -1,15 +1,15 @@
 {
   "variants": {
     "axis=x": {
-      "model": "brbiomesmod:block/stripped_sombreiro_wood",
+      "model": "brbiomesmod:block/stripped_acoita_cavalo_wood",
       "x": 90,
       "y": 90
     },
     "axis=y": {
-      "model": "brbiomesmod:block/stripped_sombreiro_wood"
+      "model": "brbiomesmod:block/stripped_acoita_cavalo_wood"
     },
     "axis=z": {
-      "model": "brbiomesmod:block/stripped_sombreiro_wood",
+      "model": "brbiomesmod:block/stripped_acoita_cavalo_wood",
       "x": 90
     }
   }
