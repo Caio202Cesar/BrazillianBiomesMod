@@ -171,6 +171,19 @@ public class WoodGroup {
     public static final RegistryObject<Block> OITI_WOOD = registerBlock("oiti_wood",
             ModLogs::new);
     //Sandbox Tree
+    public static final RegistryObject<Block> SANDBOX_TREE_LOG = registerBlock("sandbox_tree_log",
+            SilkFlossLog::new);
+    public static final RegistryObject<Block> SANDBOX_TREE_THORNLESS_LOG = registerBlock("sandbox_tree_thornless_log",
+            ModLogs::new);
+    public static final RegistryObject<Block> SANDBOX_TREE_WOOD = registerBlock("sandbox_tree_wood",
+            ModLogs::new);
+    public static final RegistryObject<Block> SANDBOX_TREE_THORNLESS_WOOD = registerBlock("sandbox_tree_thornless_wood",
+            ModLogs::new);
+    //Sombreiro
+    public static final RegistryObject<Block> SOMBREIRO_LOG = registerBlock("sombreiro_log",
+            ModLogs::new);
+    public static final RegistryObject<Block> SOMBREIRO_WOOD = registerBlock("sombreiro_wood",
+            ModLogs::new);
 
 
     /// Brazillian Rosewood
@@ -345,12 +358,9 @@ public class WoodGroup {
 
 
 
-    public static final RegistryObject<Block> SOMBREIRO_PLANKS = registerBlock("sombreiro_planks",
-            ModPlanks::new);
-    public static final RegistryObject<Block> SOMBREIRO_WOOD = registerBlock("sombreiro_wood",
-            ModLogs::new);
-    public static final RegistryObject<Block> STRIPPED_SOMBREIRO_WOOD = registerBlock("stripped_sombreiro_wood",
-            ModLogs::new);
+
+
+
     public static final RegistryObject<Block> SOMBREIRO_SLAB = registerBlock("sombreiro_slab",
             () -> new SlabBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
                     .hardnessAndResistance(3f)));
@@ -562,16 +572,7 @@ public class WoodGroup {
                     .hardnessAndResistance(3f)));
 
 
-    public static final RegistryObject<Block> SANDBOX_TREE_LOG = registerBlock("sandbox_tree_log",
-            SilkFlossLog::new);
-    public static final RegistryObject<Block> SANDBOX_TREE_THORNLESS_LOG = registerBlock("sandbox_tree_thornless_log",
-            ModLogs::new);
-    public static final RegistryObject<Block> SANDBOX_TREE_WOOD = registerBlock("sandbox_tree_wood",
-            ModLogs::new);
-    public static final RegistryObject<Block> SANDBOX_TREE_THORNLESS_WOOD = registerBlock("sandbox_tree_thornless_wood",
-            ModLogs::new);
-
-
+    /// Purpleheart
     public static final RegistryObject<Block> PURPLEHEART_WOOD = registerBlock("purpleheart_wood",
             ModLogs::new);
     public static final RegistryObject<Block> STRIPPED_PURPLEHEART_WOOD = registerBlock("stripped_purpleheart_wood",
