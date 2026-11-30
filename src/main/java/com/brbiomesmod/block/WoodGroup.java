@@ -205,7 +205,18 @@ public class WoodGroup {
             ModLogs::new);
     public static final RegistryObject<Block> ACOITA_CAVALO_WOOD = registerBlock("acoita_cavalo_wood",
             ModLogs::new);
-
+    public static final RegistryObject<Block> SOMBREIRO_SLAB = registerBlock("sombreiro_slab",
+            () -> new SlabBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
+                    .hardnessAndResistance(3f)));
+    public static final RegistryObject<Block> SOMBREIRO_STAIRS = registerBlock("sombreiro_stairs",
+            () -> new StairsBlock(() -> SOMBREIRO_PLANKS.get().getDefaultState(), AbstractBlock.Properties.create(Material.WOOD)
+                    .harvestLevel(1).harvestTool(ToolType.AXE)));
+    public static final RegistryObject<Block> SOMBREIRO_FENCE = registerBlock("sombreiro_fence",
+            () -> new FenceBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
+                    .hardnessAndResistance(3f)));
+    public static final RegistryObject<Block> SOMBREIRO_FENCE_GATE = registerBlock("sombreiro_fence_gate",
+            () -> new FenceGateBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
+                    .hardnessAndResistance(3f)));
 
     /// Imbuia
     public static final RegistryObject<Block> IMBUIA_LOG = registerBlock("imbuia_log",
@@ -355,26 +366,6 @@ public class WoodGroup {
     public static final RegistryObject<Block> BACURI_FENCE_GATE = registerBlock("bacuri_fence_gate",
             () -> new FenceGateBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
                     .hardnessAndResistance(3f)));
-
-
-
-
-
-
-    public static final RegistryObject<Block> SOMBREIRO_SLAB = registerBlock("sombreiro_slab",
-            () -> new SlabBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
-                    .hardnessAndResistance(3f)));
-    public static final RegistryObject<Block> SOMBREIRO_STAIRS = registerBlock("sombreiro_stairs",
-            () -> new StairsBlock(() -> SOMBREIRO_PLANKS.get().getDefaultState(), AbstractBlock.Properties.create(Material.WOOD)
-                    .harvestLevel(1).harvestTool(ToolType.AXE)));
-    public static final RegistryObject<Block> SOMBREIRO_FENCE = registerBlock("sombreiro_fence",
-            () -> new FenceBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
-                    .hardnessAndResistance(3f)));
-    public static final RegistryObject<Block> SOMBREIRO_FENCE_GATE = registerBlock("sombreiro_fence_gate",
-            () -> new FenceGateBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
-                    .hardnessAndResistance(3f)));
-
-
 
 
     public static final RegistryObject<Block> SCHINUS_WOOD = registerBlock("schinus_wood",
