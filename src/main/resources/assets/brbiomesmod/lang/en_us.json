@@ -19,6 +19,12 @@
   "block.brbiomesmod.xanana_big": "Big Xanana",
   "block.brbiomesmod.xaxim_plant": "Xaxim",
   "block.brbiomesmod.macela": "Macela",
+  "block.brbiomesmod.passion_fruit_vine": "Passionfruit Vine",
+  "block.brbiomesmod.passion_fruit_flowering_vine": "Passionfruit Flowering Vine",
+  "block.brbiomesmod.passion_fruit_fruiting_vine": "Passionfruit Fruiting Vine",
+  "block.brbiomesmod.passion_fruit_purple_vine": "Purple Passionfruit Vine",
+  "block.brbiomesmod.passion_fruit_purple_flowering_vine": "Purple Passionfruit Flowering Vine",
+  "block.brbiomesmod.passion_fruit_purple_fruiting_vine": "Purple Passionfruit Fruiting Vine",
 
   "block.brbiomesmod.caatinga_sand": "Caatinga Sand",
 
@@ -409,25 +415,12 @@
 
   "block.brbiomesmod.yellow_ipe_blossom": "Yellow Ipe Blossom",
   "block.brbiomesmod.yellow_ipe_leaves": "Yellow Ipe Leaves",
-  "block.brbiomesmod.yellow_ipe_fall_leaves": "Yellow Ipe Dried Branches",
+  "block.brbiomesmod.yellow_ipe_branches": "Yellow Ipe Branches",
   "block.brbiomesmod.yellow_ipe_sapling": "Yellow Ipe Sapling",
-  "block.brbiomesmod.yerba_mate_fence": "Yerba-mate Fence",
-  "block.brbiomesmod.yerba_mate_fence_gate": "Yerba-mate Fence Gate",
+
   "block.brbiomesmod.yerba_mate_leaves": "Yerba-mate Leaves",
-  "block.brbiomesmod.yerba_mate_log": "Yerba-mate Log",
-  "block.brbiomesmod.stripped_yerba_mate_log": "Stripped Yerba-mate Log",
-  "block.brbiomesmod.stripped_yerba_mate_wood": "Stripped Yerba-mate Wood",
-  "block.brbiomesmod.yerba_mate_planks": "Yerba-mate Planks",
-  "block.brbiomesmod.yerba_mate_stairs": "Yerba-mate Stairs",
   "block.brbiomesmod.yerba_mate_sapling": "Yerba-mate Sapling",
-  "block.brbiomesmod.yerba_mate_wood": "Yerba-mate Wood",
-  "block.brbiomesmod.yerba_mate_slab": "Yerba-mate Slab",
-  "block.brbiomesmod.passion_fruit_vine": "Passionfruit Vine",
-  "block.brbiomesmod.passion_fruit_flowering_vine": "Passionfruit Flowering Vine",
-  "block.brbiomesmod.passion_fruit_fruiting_vine": "Passionfruit Fruiting Vine",
-  "block.brbiomesmod.passion_fruit_purple_vine": "Purple Passionfruit Vine",
-  "block.brbiomesmod.passion_fruit_purple_flowering_vine": "Purple Passionfruit Flowering Vine",
-  "block.brbiomesmod.passion_fruit_purple_fruiting_vine": "Purple Passionfruit Fruiting Vine",
+
   "block.brbiomesmod.sombreiro_fence": "Sombreiro Fence",
   "block.brbiomesmod.sombreiro_fence_gate": "Sombreiro Fence Gate",
   "block.brbiomesmod.sombreiro_log": "Sombreiro Log",
@@ -575,8 +568,6 @@
   "block.brbiomesmod.podocarpus_lambertii_sapling": "podocarpus lambertii Sapling",
 
   "block.brbiomesmod.jenipapo_wood": "Jenipapo Wood",
-
-
 
   "block.brbiomesmod.purpleheart_wood": "Purpleheart Wood",
 
