@@ -29,6 +29,7 @@ private static ConfiguredSurfaceBuilder<?> DefaultSurfaceBuilder;
 public static final RegistryObject<Biome> SERRA_DO_MAR_HIGHLAND_FOREST = BIOMES.register("serra_do_mar_highland_forest",
         () -> makeAtlanticForestBiome(() -> ConfiguredSurfaceBuilders.GRASS, 2.0f, 0.25f));
 
+//Remove Nrazilwood (it is a litoranic species, from Rio Grande do Norte to Rio de Janeiro)
 private static Biome makeAtlanticForestBiome(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder, float depth, float scale) {
     MobSpawnInfo.Builder mobspawninfo$builder = new MobSpawnInfo.Builder();
     DefaultBiomeFeatures.withBatsAndHostiles(mobspawninfo$builder);
