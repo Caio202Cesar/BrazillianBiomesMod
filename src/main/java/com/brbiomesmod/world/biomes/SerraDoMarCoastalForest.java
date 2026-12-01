@@ -27,6 +27,7 @@ private static ConfiguredSurfaceBuilder<?> DefaultSurfaceBuilder;
 public static final RegistryObject<Biome> SERRA_DO_MAR_COASTAL_FOREST = BIOMES.register("serra_do_mar_coastal_forest",
         () -> makeAtlanticForestBiome(() -> ConfiguredSurfaceBuilders.OCEAN_SAND, 2.0f, 0.25f));
 
+//Remove species hardy to zone 10 (sapucaia, brazilwood, keep species like black_canela).
 private static Biome makeAtlanticForestBiome(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder, float depth, float scale) {
     MobSpawnInfo.Builder mobspawninfo$builder = new MobSpawnInfo.Builder();
     DefaultBiomeFeatures.withBatsAndHostiles(mobspawninfo$builder);
