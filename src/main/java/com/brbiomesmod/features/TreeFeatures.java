@@ -8,6 +8,7 @@ import com.brbiomesmod.features.TreeDecorators.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.CanaryDateFoliagePlacer;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.CoconutFoliagePlacer;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.VirginianaFoliagePlacer;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.MegaBlobFoliagePlacer;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TrunkPlacers.AncientMetrosiderosTrunkPlacer;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TrunkPlacers.ThinUmbrellaTrunkPlacer;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TrunkPlacers.UmbrellaTrunkPlacer;
@@ -1373,7 +1374,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
         protected static final BlockState JELLY_PALM_LOG = TreesGroup.JELLY_PALM_LOG.get().getDefaultState();
         protected static final BlockState JELLY_PALM_LEAVES = TreesGroup.JELLY_PALM_LEAVES.get().getDefaultState();
 
-        protected static final BlockState SOMBREIRO_LOG = TreesGroup.SOMBREIRO_LOG.get().getDefaultState();
+        protected static final BlockState SOMBREIRO_LOG = WoodGroup.SOMBREIRO_LOG.get().getDefaultState();
         protected static final BlockState SOMBREIRO_LEAVES = TreesGroup.SOMBREIRO_LEAVES.get().getDefaultState();
 
         protected static final BlockState CASHEW_LOG = WoodGroup.CASHEW_LOG.get().getDefaultState();
