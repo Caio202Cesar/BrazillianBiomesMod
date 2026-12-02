@@ -143,6 +143,8 @@ public class BrazillianBiomesMod {
                     .put(WoodGroup.SILK_FLOSS_WOOD.get(), Blocks.STRIPPED_JUNGLE_WOOD)
                     .put(WoodGroup.KAPOK_LOG.get(), Blocks.STRIPPED_JUNGLE_LOG)
                     .put(WoodGroup.KAPOK_WOOD.get(), Blocks.STRIPPED_JUNGLE_WOOD)
+                    .put(WoodGroup.PINK_JEQUITIBA_LOG.get(), Blocks.STRIPPED_JUNGLE_LOG)
+                    .put(WoodGroup.PINK_JEQUITIBA_WOOD.get(), Blocks.STRIPPED_JUNGLE_WOOD)
                     .put(WoodGroup.COCOA_LOG.get(), Blocks.STRIPPED_JUNGLE_LOG)
                     .put(WoodGroup.SANDBOX_TREE_LOG.get(), WoodGroup.SANDBOX_TREE_THORNLESS_LOG.get())
                     .put(WoodGroup.SANDBOX_TREE_WOOD.get(), WoodGroup.SANDBOX_TREE_THORNLESS_WOOD.get())

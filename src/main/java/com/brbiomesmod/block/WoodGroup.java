@@ -282,7 +282,11 @@ public class WoodGroup {
     //Cocoa
     public static final RegistryObject<Block> COCOA_LOG = registerBlock("cocoa_log",
             CocoaLog::new);
-
+    //Pink Jequitiba
+    public static final RegistryObject<Block> PINK_JEQUITIBA_LOG = registerBlock("pink_jequitiba_log",
+            ModLogs::new);
+    public static final RegistryObject<Block> PINK_JEQUITIBA_WOOD = registerBlock("pink_jequitiba_wood",
+            ModLogs::new);
 
     /// Balsa
     public static final RegistryObject<Block> BALSA_PLANKS = registerBlock("balsa_planks",
