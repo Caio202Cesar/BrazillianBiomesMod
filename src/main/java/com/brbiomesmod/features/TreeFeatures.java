@@ -1239,7 +1239,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.FIG_LOG),
                     new SimpleBlockStateProvider(States.FICUS_CESTRIFOLIA_LEAVES),
                     new VirginianaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
-                    new UmbrellaTrunkPlacer(3, 4, 2, 5, 7),
+                    new UmbrellaTrunkPlacer(3, 4, 2, 5, 6),
                     new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
                     .setDecorators(ImmutableList.of(Placements.SPANISH_MOSS_PLACEMENT075))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines().build()));
@@ -1633,7 +1633,8 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     .configure(new AtSurfaceWithExtraConfig(8, 0.1F, 1))));
     public static final ConfiguredFeature<?, ?> PAMPAS_TREES = register("pampas_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(CAVEN_THORN_TREE.withChance(0.3F),
-                    COCKSPUR_CORAL_TREE1.withChance(0.1F), COCKSPUR_CORAL_TREE2.withChance(0.2F)), ALGARROBILLO_TREE))
+                    COCKSPUR_CORAL_TREE1.withChance(0.1F), COCKSPUR_CORAL_TREE2.withChance(0.2F),
+                            FICUS_CESTRIFOLIA_TREE.withChance(0.2F)), ALGARROBILLO_TREE))
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(0, 0.1F, 2))));
     public static final ConfiguredFeature<?, ?> PAMPAS_HIGHLAND_PODOCARPUS = register("pampas_highland_podocarpus",
@@ -1643,7 +1644,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     .configure(new AtSurfaceWithExtraConfig(2, 0.1F, 2))));
     public static final ConfiguredFeature<?, ?> PAMPAS_RIPARIAN_TREES = register("pampas_riparian_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(HUMBOLDT_WILLOW_TREE.withChance(0.3F),
-                    QUEEN_PALM.withChance(0.12F), PERUVIAN_PEPPER_FANCY_TREE.withChance(0.23F),
+                    QUEEN_PALM.withChance(0.12F), PERUVIAN_PEPPER_FANCY_TREE.withChance(0.23F), FICUS_CESTRIFOLIA_TREE.withChance(0.12F),
                             PERUVIAN_PEPPER_TREE.withChance(0.2F), JELLY_PALM.withChance(0.21F),
                             TALL_JELLY_PALM.withChance(0.14F)), BRAZILLIAN_PEPPER_STOUT_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(3, 0.3F, 4))));
