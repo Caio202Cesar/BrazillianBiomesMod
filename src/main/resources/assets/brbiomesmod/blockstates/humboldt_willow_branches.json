@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "brbiomesmod:block/humboldt_willow_branches"
+      "model": "caiocesarbiomes:block/weeping_willow_branches"
     }
   }
 }
