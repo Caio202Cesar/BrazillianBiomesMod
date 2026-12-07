@@ -65,7 +65,7 @@ private static Biome makeCocalForestBeach(final Supplier<ConfiguredSurfaceBuilde
     biomegenerationsettings$builder.withFeature(GenerationStage.Decoration.LAKES, Features.LAKE_LAVA);
 
     return (new Biome.Builder()).precipitation(Biome.RainType.NONE).category(Biome.Category.BEACH).depth(depth).scale(scale)
-            .temperature(1.0F).downfall(0.5F).setEffects((new BiomeAmbience.Builder()).setWaterColor(216870)
+            .temperature(1.0F).downfall(0.0F).setEffects((new BiomeAmbience.Builder()).setWaterColor(216870)
                     .setWaterFogColor(362307).withSkyColor(7254527).withFoliageColor(7441937)
                     .withGrassColor(12564309).setFogColor(13494015)
                     .setAmbientSound(SoundEvents.MUSIC_CREATIVE)
