@@ -1,6 +1,7 @@
 package com.brbiomesmod.world.biomes.Util;
 
 import com.brbiomesmod.world.biomes.*;
+import com.brbiomesmod.world.biomes.ModBiomes.DunasRestinga.DunasRestingaBiome;
 import net.minecraft.util.RegistryKey;
 import net.minecraft.world.biome.Biome;
 import net.minecraftforge.common.BiomeDictionary;

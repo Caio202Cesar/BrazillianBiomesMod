@@ -1,4 +1,4 @@
-package com.brbiomesmod.world.biomes;
+package com.brbiomesmod.world.biomes.ModBiomes.DunasRestinga;
 
 import com.brbiomesmod.BrazillianBiomesMod;
 import com.brbiomesmod.features.ModDefaultBiomeFeatures;

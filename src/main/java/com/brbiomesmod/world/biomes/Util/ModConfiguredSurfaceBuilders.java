@@ -25,7 +25,7 @@ public class ModConfiguredSurfaceBuilders {
 
     public static ConfiguredSurfaceBuilder<?> RESTINGA_SURFACE = register("restinga_surface",
             SurfaceBuilder.DEFAULT.func_242929_a(new SurfaceBuilderConfig(
-                    Blocks.PODZOL.getBlock().getDefaultState(), //top material
+                    Blocks.GRASS_BLOCK.getBlock().getDefaultState(), //top material
                     Blocks.SAND.getBlock().getDefaultState(), //under material
                     Blocks.SAND.getBlock().getDefaultState() //underwater material
             )));

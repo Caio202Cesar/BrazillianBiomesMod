@@ -3,7 +3,7 @@ package com.brbiomesmod.world.gen;
 import com.brbiomesmod.BrazillianBiomesMod;
 import com.brbiomesmod.entity.ModEntityTypes;
 import com.brbiomesmod.world.biomes.*;
-import net.minecraft.entity.EntityClassification;
+import com.brbiomesmod.world.biomes.ModBiomes.DunasRestinga.DunasRestingaBiome;
 import net.minecraft.world.biome.MobSpawnInfo;
 import net.minecraftforge.event.world.BiomeLoadingEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
