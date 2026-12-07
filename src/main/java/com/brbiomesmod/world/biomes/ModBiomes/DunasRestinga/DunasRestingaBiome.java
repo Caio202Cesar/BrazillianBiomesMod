@@ -66,8 +66,8 @@ public class DunasRestingaBiome {
 
         return (new Biome.Builder()).precipitation(Biome.RainType.NONE).category(Biome.Category.BEACH).depth(depth).scale(scale)
                 .temperature(1.0F).downfall(0.0F).setEffects((new BiomeAmbience.Builder()).setWaterColor(4757429)
-                        .setWaterFogColor(4765085).withSkyColor(4169700).withFoliageColor(4110351)
-                        .withGrassColor(6604607).setFogColor(14807295)
+                        .setWaterFogColor(4765085).withSkyColor(4169700).withFoliageColor(7441937)
+                        .withGrassColor(12564309).setFogColor(14807295)
                         .setAmbientSound(SoundEvents.MUSIC_CREATIVE)
                         .setMusic(BackgroundMusicTracks.getDefaultBackgroundMusicSelector(SoundEvents.MUSIC_CREATIVE))
                         .build())

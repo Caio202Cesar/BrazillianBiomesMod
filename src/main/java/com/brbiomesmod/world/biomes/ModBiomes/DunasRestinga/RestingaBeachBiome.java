@@ -56,8 +56,8 @@ public class RestingaBeachBiome {
 
         return (new Biome.Builder()).precipitation(Biome.RainType.NONE).category(Biome.Category.BEACH).depth(depth).scale(scale)
                 .temperature(1.0F).downfall(0.0F).setEffects((new BiomeAmbience.Builder()).setWaterColor(4445678)
-                        .setWaterFogColor(270131).withSkyColor(8103167).withFoliageColor(4110351)
-                        .withGrassColor(6604607).setFogColor(13028309)
+                        .setWaterFogColor(270131).withSkyColor(8103167).withFoliageColor(7441937)
+                        .withGrassColor(12564309).setFogColor(13028309)
                         .setAmbientSound(ModSoundEvents.BEACH_AMBIENCE.get())
                         .setMusic(BackgroundMusicTracks.getDefaultBackgroundMusicSelector(SoundEvents.MUSIC_CREATIVE))
                         .build())
