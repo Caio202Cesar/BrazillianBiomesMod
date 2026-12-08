@@ -172,6 +172,15 @@ public class TreesGroup {
             () -> new FlowerPotBlock(TreesGroup.YELLOW_IPE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
     //Highland Yellow
+    public static final RegistryObject<Block> HIGHLAND_YELLOW_IPE_LEAVES = registerBlock("highland_yellow_ipe_leaves",
+            () -> new YellowIpeLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.HIGHLAND_YELLOW_IPE_BRANCHES));
+    public static final RegistryObject<Block> HIGHLAND_YELLOW_IPE_BRANCHES = registerBlock("yellow_ipe_branches",
+            () -> new YellowIpeFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+    public static final RegistryObject<Block> HIGHLAND_YELLOW_IPE_BLOSSOM = registerBlock("yellow_ipe_blossom",
+            () -> new YellowIpeBlossom(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.HIGHLAND_YELLOW_IPE_LEAVES));
     //Purple
     public static final RegistryObject<Block> PURPLE_IPE_LEAVES = registerBlock("purple_ipe_leaves",
             () -> new PurpleIpeLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
