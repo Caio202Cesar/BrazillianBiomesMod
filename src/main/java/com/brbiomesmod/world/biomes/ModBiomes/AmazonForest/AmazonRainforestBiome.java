@@ -1,4 +1,4 @@
-package com.brbiomesmod.world.biomes;
+package com.brbiomesmod.world.biomes.ModBiomes.AmazonForest;
 
 import com.brbiomesmod.BrazillianBiomesMod;
 import com.brbiomesmod.features.ModDefaultBiomeFeatures;
@@ -10,10 +10,8 @@ import net.minecraft.entity.EntityType;
 import net.minecraft.util.SoundEvents;
 import net.minecraft.world.biome.*;
 import net.minecraft.world.gen.GenerationStage;
-import net.minecraft.world.gen.feature.Features;
 import net.minecraft.world.gen.feature.structure.StructureFeatures;
 import net.minecraft.world.gen.surfacebuilders.ConfiguredSurfaceBuilder;
-import net.minecraft.world.gen.surfacebuilders.ConfiguredSurfaceBuilders;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.RegistryObject;
 import net.minecraftforge.registries.DeferredRegister;
@@ -21,15 +19,15 @@ import net.minecraftforge.registries.ForgeRegistries;
 
 import java.util.function.Supplier;
 
-public class AmazonVarzeaForestBiome {
+public class AmazonRainforestBiome {
 public static final DeferredRegister<Biome> BIOMES
         = DeferredRegister.create(ForgeRegistries.BIOMES, BrazillianBiomesMod.MOD_ID);
 
 private static ConfiguredSurfaceBuilder<?> DefaultSurfaceBuilder;
-public static final RegistryObject<Biome> AMAZON_VARZEA_FOREST = BIOMES.register("amazon_varzea_forest",
-        () -> makeAmazonRainforestBiome(() -> ConfiguredSurfaceBuilders.SWAMP, -0.5F, 0.0f));
+public static final RegistryObject<Biome> AMAZON_RAINFOREST = BIOMES.register("amazon_rainforest",
+        () -> makeAmazonRainforestBiome(() -> ModConfiguredSurfaceBuilders.FOREST_SURFACE, 0.1f, 0.2f));
 
-//Varzea trees: kapok, sandbox tree, andiroba and buriti
+
 private static Biome makeAmazonRainforestBiome(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder, float depth, float scale) {
     MobSpawnInfo.Builder mobspawninfo$builder = new MobSpawnInfo.Builder();
     DefaultBiomeFeatures.withBatsAndHostiles(mobspawninfo$builder);
@@ -39,12 +37,11 @@ private static Biome makeAmazonRainforestBiome(final Supplier<ConfiguredSurfaceB
             new MobSpawnInfo.Spawners(EntityType.PARROT, 100, 7, 10));
     mobspawninfo$builder.withSpawner(EntityClassification.CREATURE,
             new MobSpawnInfo.Spawners(EntityType.OCELOT, 100, 7, 10));
-    mobspawninfo$builder.withSpawner(EntityClassification.MONSTER,
-            new MobSpawnInfo.Spawners(EntityType.SLIME, 100, 7, 10));
 
     BiomeGenerationSettings.Builder biomegenerationsettings$builder =
             (new BiomeGenerationSettings.Builder()).withSurfaceBuilder(surfaceBuilder);
 
+    //Large lakes? What does gen these lakes here?
     biomegenerationsettings$builder.withStructure(StructureFeatures.MINESHAFT);
     biomegenerationsettings$builder.withStructure(StructureFeatures.RUINED_PORTAL_JUNGLE);
     biomegenerationsettings$builder.withStructure(StructureFeatures.BURIED_TREASURE);
@@ -55,21 +52,18 @@ private static Biome makeAmazonRainforestBiome(final Supplier<ConfiguredSurfaceB
     DefaultBiomeFeatures.withMonsterRoom(biomegenerationsettings$builder);
     DefaultBiomeFeatures.withCommonOverworldBlocks(biomegenerationsettings$builder);
     DefaultBiomeFeatures.withOverworldOres(biomegenerationsettings$builder);
-    DefaultBiomeFeatures.withClayDisks(biomegenerationsettings$builder);
     DefaultBiomeFeatures.withStrongholdAndMineshaft(biomegenerationsettings$builder);
     DefaultBiomeFeatures.withFossils(biomegenerationsettings$builder);
-    DefaultBiomeFeatures.withSavannaGrass(biomegenerationsettings$builder);
-    DefaultBiomeFeatures.withNoiseTallGrass(biomegenerationsettings$builder);
-    DefaultBiomeFeatures.withSimpleSeagrass(biomegenerationsettings$builder);
+    ModDefaultBiomeFeatures.withAmazonTrees(biomegenerationsettings$builder);
+    ModDefaultBiomeFeatures.withGuaranaShrubs(biomegenerationsettings$builder);
     ModDefaultBiomeFeatures.withCassavaPlants(biomegenerationsettings$builder);
-    ModDefaultBiomeFeatures.withAmazonVarzeaTrees(biomegenerationsettings$builder);
-    ModDefaultBiomeFeatures.withVarzeaPalms(biomegenerationsettings$builder);
+    ModDefaultBiomeFeatures.withAmazonianPlants(biomegenerationsettings$builder);
 
-    biomegenerationsettings$builder.withFeature(GenerationStage.Decoration.VEGETAL_DECORATION, TreeFeatures.CAMU_CAMU_TREE);
+    biomegenerationsettings$builder.withFeature(GenerationStage.Decoration.VEGETAL_DECORATION, TreeFeatures.AMAZON_CANOPY_TREES);
 
-    return (new Biome.Builder()).precipitation(Biome.RainType.RAIN).category(Biome.Category.RIVER).depth(depth).scale(scale)
-            .temperature(1.0F).downfall(0.9F).setEffects((new BiomeAmbience.Builder()).setWaterColor(10787684)
-                    .setWaterFogColor(10787684).withSkyColor(4169700).withFoliageColor(3830303)
+    return (new Biome.Builder()).precipitation(Biome.RainType.RAIN).category(Biome.Category.JUNGLE).depth(depth).scale(scale)
+            .temperature(1.0F).downfall(0.9F).setEffects((new BiomeAmbience.Builder()).setWaterColor(993300)
+                    .setWaterFogColor(993300).withSkyColor(4169700).withFoliageColor(3830303)
                     .withGrassColor(6604607).setFogColor(14807295)
                     .setAmbientSound(SoundEvents.MUSIC_CREATIVE)
                     .setMusic(BackgroundMusicTracks.getDefaultBackgroundMusicSelector(SoundEvents.MUSIC_CREATIVE))

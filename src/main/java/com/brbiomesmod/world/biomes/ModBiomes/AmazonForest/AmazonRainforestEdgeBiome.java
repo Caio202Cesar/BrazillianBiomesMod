@@ -1,9 +1,8 @@
-package com.brbiomesmod.world.biomes;
+package com.brbiomesmod.world.biomes.ModBiomes.AmazonForest;
 
 import com.brbiomesmod.BrazillianBiomesMod;
 import com.brbiomesmod.features.ModDefaultBiomeFeatures;
 import com.brbiomesmod.features.TreeFeatures;
-import com.brbiomesmod.world.biomes.Util.ModConfiguredSurfaceBuilders;
 import net.minecraft.client.audio.BackgroundMusicTracks;
 import net.minecraft.entity.EntityClassification;
 import net.minecraft.entity.EntityType;
