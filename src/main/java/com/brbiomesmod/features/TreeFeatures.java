@@ -1187,7 +1187,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.OITI_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.OITICICA_LEAVES),
                     new VirginianaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
-                    new UmbrellaTrunkPlacer(3, 4, 2, 5, 4),
+                    new UmbrellaTrunkPlacer(4, 12, 2, 5, 4),
                     new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
                     .setIgnoreVines().build()));
 
