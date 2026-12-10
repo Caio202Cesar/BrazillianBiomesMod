@@ -175,10 +175,10 @@ public class TreesGroup {
     public static final RegistryObject<Block> HIGHLAND_YELLOW_IPE_LEAVES = registerBlock("highland_yellow_ipe_leaves",
             () -> new YellowIpeLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.HIGHLAND_YELLOW_IPE_BRANCHES));
-    public static final RegistryObject<Block> HIGHLAND_YELLOW_IPE_BRANCHES = registerBlock("yellow_ipe_branches",
+    public static final RegistryObject<Block> HIGHLAND_YELLOW_IPE_BRANCHES = registerBlock("highland_yellow_ipe_branches",
             () -> new YellowIpeFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> HIGHLAND_YELLOW_IPE_BLOSSOM = registerBlock("yellow_ipe_blossom",
+    public static final RegistryObject<Block> HIGHLAND_YELLOW_IPE_BLOSSOM = registerBlock("highland_yellow_ipe_blossom",
             () -> new YellowIpeBlossom(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.HIGHLAND_YELLOW_IPE_LEAVES));
     //Purple

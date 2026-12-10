@@ -952,7 +952,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new MegaBlobFoliagePlacer(FeatureSpread.create(4), FeatureSpread.create(0), 6),
                     new ThinUmbrellaTrunkPlacer(5, 7, 4, 7, 5),
                     new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
-                    .setDecorators(ImmutableList.of(Placements.SPANISH_MOSS_PLACEMENT, Placements.RESURRECTION_FERN_PLACEMENT075))
+                    .setDecorators(ImmutableList.of(Placements.SPANISH_MOSS_PLACEMENT, Placements.RESURRECTION_FERN_PLACEMENT))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Silk Floss Trees
