@@ -49,7 +49,7 @@ public class RestingaBeachBiome {
         DefaultBiomeFeatures.withOverworldOres(biomegenerationsettings$builder);
         DefaultBiomeFeatures.withDisks(biomegenerationsettings$builder);
         DefaultBiomeFeatures.withBadlandsGrass(biomegenerationsettings$builder);
-        ModDefaultBiomeFeatures.withIpomaeaPesCaprae(biomegenerationsettings$builder); //Add Ipomaea Pes Caprae
+        ModDefaultBiomeFeatures.withIpomaeaPesCaprae(biomegenerationsettings$builder);
 
         biomegenerationsettings$builder.withFeature(GenerationStage.Decoration.LAKES, Features.LAKE_LAVA);
 
