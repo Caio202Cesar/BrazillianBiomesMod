@@ -47,10 +47,6 @@ public class ModFeatures implements IFeatureConfig {
             Feature.FLOWER.withConfiguration(ModFeatures.Configs.TURK_TURBAN_CACTUS_CONFIG).withPlacement(Features.Placements.VEGETATION_PLACEMENT)
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).count(4));
 
-    public static final ConfiguredFeature<?, ?> IPOMAEA_PES_CAPRAE_PATCH = register("ipomaea_pes_caprae_patch",
-            Feature.FLOWER.withConfiguration(ModFeatures.Configs.IPOMAEA_PES_CAPRAE_CONFIG).withPlacement(Features.Placements.VEGETATION_PLACEMENT)
-                    .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).count(7));
-
     public static final ConfiguredFeature<?, ?> ATLANTIC_FOREST_FLOWERS = register("atlantic_forest_flowers",
             Feature.FLOWER.withConfiguration(ModFeatures.Configs.ATLANTIC_FOREST_FLOWERS_CONFIG).withPlacement(Features.Placements.VEGETATION_PLACEMENT)
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).count(20));
@@ -116,11 +112,6 @@ public class ModFeatures implements IFeatureConfig {
                         .addWeightedBlockstate(States.SMALL_XAXIM, 2),
                         SimpleBlockPlacer.PLACER)).tries(64).build();
 
-        public static final BlockClusterFeatureConfig IPOMAEA_PES_CAPRAE_CONFIG =
-                (new BlockClusterFeatureConfig.Builder((new WeightedBlockStateProvider())
-                        .addWeightedBlockstate(States.IPOMAEA_PES_CAPRAE, 3),
-                        SimpleBlockPlacer.PLACER)).tries(64).build();
-
         public static final BlockClusterFeatureConfig XANANA_FLOWER_CONFIG =
                 (new BlockClusterFeatureConfig.Builder((new WeightedBlockStateProvider())
                         .addWeightedBlockstate(States.XANANA1, 5)
@@ -160,7 +151,6 @@ public class ModFeatures implements IFeatureConfig {
         protected static final BlockState TURK_TURBAN_FRUITING = PlantsGroup.TURK_TURBAN_FRUITING_CACTUS.get().getDefaultState();
         protected static final BlockState CATTLEYA_PURPURATA = PlantsGroup.CATTLEYA_PURPURATA.get().getDefaultState();
         protected static final BlockState CATTLEYA_LADY_ACKLAND = PlantsGroup.CATTLEYA_LADY_ACKLAND.get().getDefaultState();
-        protected static final BlockState IPOMAEA_PES_CAPRAE = PlantsGroup.IPOMAEA_PES_CAPRAE.get().getDefaultState();
         protected static final BlockState XANANA1 = PlantsGroup.XANANA.get().getDefaultState();
         protected static final BlockState XANANA2 = PlantsGroup.XANANA_BIG.get().getDefaultState();
         protected static final BlockState MACELA = PlantsGroup.MACELA.get().getDefaultState();

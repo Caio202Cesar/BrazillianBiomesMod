@@ -113,9 +113,6 @@ public class ModDefaultBiomeFeatures {
     public static void withPurplePassionvineAtlanticForestTrees(BiomeGenerationSettings.Builder builder) {
         builder.withFeature(GenerationStage.Decoration.VEGETAL_DECORATION, TreeFeatures.ATLANTIC_FOREST_TREES_WITH_PURPLE_PASSIONVINE);
     }
-    public static void withIpomaeaPesCaprae(BiomeGenerationSettings.Builder builder) {
-        builder.withFeature(GenerationStage.Decoration.VEGETAL_DECORATION, ModFeatures.IPOMAEA_PES_CAPRAE_PATCH);
-    }
     public static void withPampasTrees(BiomeGenerationSettings.Builder builder) {
         builder.withFeature(GenerationStage.Decoration.VEGETAL_DECORATION, TreeFeatures.PAMPAS_TREES);
     }

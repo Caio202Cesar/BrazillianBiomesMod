@@ -228,12 +228,7 @@ public class PlantsGroup {
     public static final RegistryObject<Block> POTTED_BIG_XANANA = BLOCKS.register("potted_big_xanana",
             () -> new FlowerPotBlock(PlantsGroup.XANANA_BIG.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
-    public static final RegistryObject<Block> IPOMAEA_PES_CAPRAE = registerBlock("ipomaea_pes_caprae",
-            BeachFlower::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_IPOMAEA_PES_CAPRAE = BLOCKS.register("potted_ipomaea_pes_caprae",
-            () -> new FlowerPotBlock(PlantsGroup.IPOMAEA_PES_CAPRAE.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

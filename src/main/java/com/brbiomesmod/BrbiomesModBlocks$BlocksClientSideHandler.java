@@ -31,7 +31,6 @@ public class BrbiomesModBlocks$BlocksClientSideHandler {
     public static void clientSetup(FMLClientSetupEvent event) {
         CassavaPlant.registerRenderLayer();
         XaximPlant.registerRenderLayer();
-        BeachFlower.registerRenderLayer();
         XananaFlower.registerRenderLayer();
         BullNettlePlant.registerRenderLayer();
         PassionfruitVine.registerRenderLayer();
