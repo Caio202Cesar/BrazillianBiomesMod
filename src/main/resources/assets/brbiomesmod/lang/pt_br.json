@@ -1,9 +1,6 @@
 {
   "block.brbiomesmod.acai_bunch": "Cacho de açaí",
-  "block.brbiomesmod.algarrobillo_fence": "Cerca de inhanduvá",
-  "block.brbiomesmod.algarrobillo_fence_gate": "Portão de inhanduvá",
-  "block.brbiomesmod.algarrobillo_log": "Tronco de inhanduvá",
-  "block.brbiomesmod.algarrobillo_slab": "Laje de inhanduvá",
+
   "block.brbiomesmod.algarrobillo_wood": "Madeira de inhanduvá",
   "block.brbiomesmod.algarrobillo_leaves": "Folhas de inhanduvá",
   "block.brbiomesmod.algarrobillo_planks": "Tábuas de inhanduvá",
@@ -881,5 +878,21 @@
   "block.brbiomesmod.pequi_planks": "Tábuas de pequizeiro",
   "block.brbiomesmod.sandbox_tree_planks": "Tábuas de açacu",
   "block.brbiomesmod.humboldt_willow_planks": "Tábuas de salgueiro-de-humboldt",
-  "block.brbiomesmod.oiti_planks": "Tábuas de oiti"
+  "block.brbiomesmod.oiti_planks": "Tábuas de oiti",
+  "block.brbiomesmod.apricot_ipe_branches": "Apricot Ipe Branches",
+  "block.brbiomesmod.pink_ipe_branches": "Pink Ipe Branches",
+  "block.brbiomesmod.purple_ipe_branches": "Purple Ipe Branches",
+  "block.brbiomesmod.white_ipe_branches": "White Ipe Branches",
+  "block.brbiomesmod.yellow_ipe_branches": "Yellow Ipe Branches",
+  "block.brbiomesmod.purpleheart_wood": "Purpleheart Wood",
+  "block.brbiomesmod.purpleheart_slab": "Purpleheart Slab",
+  "block.brbiomesmod.purpleheart_fence": "Purpleheart Fence",
+  "block.brbiomesmod.purpleheart_fence_gate": "Purpleheart Fence Gate",
+  "block.brbiomesmod.purpleheart_stairs": "Purpleheart Stairs",
+  "block.brbiomesmod.guapuruvu_slab": "Guapuruvu Slab",
+  "block.brbiomesmod.guapuruvu_fence": "Guapuruvu Fence",
+  "block.brbiomesmod.guapuruvu_fence_gate": "Guapuruvu Fence Gate",
+  "block.brbiomesmod.guapuruvu_stairs": "Guapuruvu Stairs",
+  "block.brbiomesmod.oiti_leaves": "Oiti Leaves",
+  "block.brbiomesmod.oiti_sapling": "Oiti Sapling"
 }

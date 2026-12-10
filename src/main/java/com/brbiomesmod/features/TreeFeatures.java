@@ -951,15 +951,8 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.SAPUCAIA_LEAVES),
                     new MegaBlobFoliagePlacer(FeatureSpread.create(4), FeatureSpread.create(0), 6),
                     new ThinUmbrellaTrunkPlacer(5, 7, 4, 7, 5),
-                    new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty()))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> SAPUCAIA_TREE2 = register("sapucaia_tree2",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.SAPUCAIA_LOG),
-                    new SimpleBlockStateProvider(States.SAPUCAIA_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(3, 11, 0),
-                    new TwoLayerFeature(0, 0, 0,
-                            OptionalInt.of(4)))).setDecorators(ImmutableList.of(
-                            Placements.SPANISH_MOSS_PLACEMENT, Placements.RESURRECTION_FERN_PLACEMENT075))
+                    new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
+                    .setDecorators(ImmutableList.of(Placements.SPANISH_MOSS_PLACEMENT, Placements.RESURRECTION_FERN_PLACEMENT075))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Silk Floss Trees
@@ -1253,10 +1246,10 @@ public abstract class TreeFeatures implements IFeatureConfig {
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> OITI_FANCY_TREE = register("oiti_fancy_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.OITI_LOG),
                     new SimpleBlockStateProvider(States.OITI_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(3, 11, 0),
-                    new TwoLayerFeature(0, 0, 0,
-                            OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                    new MegaBlobFoliagePlacer(FeatureSpread.create(4), FeatureSpread.create(0), 6),
+                    new ThinUmbrellaTrunkPlacer(5, 7, 4, 7, 5),
+                    new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BIG_OITI_TREE = register("big_oiti_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.OITI_LOG),
                     new SimpleBlockStateProvider(States.OITI_LEAVES),
