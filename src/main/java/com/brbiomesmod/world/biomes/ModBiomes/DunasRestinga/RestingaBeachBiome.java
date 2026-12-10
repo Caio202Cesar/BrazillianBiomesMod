@@ -1,7 +1,7 @@
 package com.brbiomesmod.world.biomes.ModBiomes.DunasRestinga;
 
 import com.brbiomesmod.BrazillianBiomesMod;
-import com.brbiomesmod.features.ModDefaultBiomeFeatures;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.ModDefaultBiomeFeatures;
 import com.caiocesarmods.caiocesarbiomes.Util.ModSoundEvents;
 import net.minecraft.client.audio.BackgroundMusicTracks;
 import net.minecraft.entity.EntityClassification;
