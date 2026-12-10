@@ -952,7 +952,14 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new MegaBlobFoliagePlacer(FeatureSpread.create(4), FeatureSpread.create(0), 6),
                     new ThinUmbrellaTrunkPlacer(5, 7, 4, 7, 5),
                     new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
-                    .setDecorators(ImmutableList.of(Placements.SPANISH_MOSS_PLACEMENT, Placements.RESURRECTION_FERN_PLACEMENT))
+                    .setDecorators(ImmutableList.of(Placements.SPANISH_MOSS_PLACEMENT))
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> DRY_SAPUCAIA_TREE1 = register("dry_sapucaia_tree1",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.SAPUCAIA_LOG),
+                    new SimpleBlockStateProvider(States.SAPUCAIA_BRANCHES),
+                    new MegaBlobFoliagePlacer(FeatureSpread.create(4), FeatureSpread.create(0), 6),
+                    new ThinUmbrellaTrunkPlacer(5, 7, 4, 7, 5),
+                    new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Silk Floss Trees
@@ -1476,6 +1483,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
 
         protected static final BlockState SAPUCAIA_LOG = WoodGroup.SAPUCAIA_LOG.get().getDefaultState();
         protected static final BlockState SAPUCAIA_LEAVES = TreesGroup.SAPUCAIA_LEAVES.get().getDefaultState();
+        protected static final BlockState SAPUCAIA_BRANCHES = TreesGroup.SAPUCAIA_BRANCHES.get().getDefaultState();
 
         protected static final BlockState MONKEY_CAJARANA_LOG = WoodGroup.MONKEY_CAJARANA_LOG.get().getDefaultState();
         protected static final BlockState MONKEY_CAJARANA_LEAVES = TreesGroup.MONKEY_CAJARANA_LEAVES.get().getDefaultState();
@@ -1601,14 +1609,14 @@ public abstract class TreeFeatures implements IFeatureConfig {
     //Mata dos cocais
     public static final ConfiguredFeature<?, ?> COCAL_FOREST_PALMS = register("cocal_forest_palms",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(BURITI_PALM.withChance(0.2F),
-                    BURITI_PALM_WITH_VINE.withChance(0.2F), OITICICA_TREE.withChance(0.2F), BABASSU_PALM2.withChance(0.2F),
+                    BURITI_PALM_WITH_VINE.withChance(0.2F),  BABASSU_PALM2.withChance(0.2F),
                     CARNAUBA_PALM.withChance(0.2F), CARNAUBA_PALM_WITH_PASSIONVINE.withChance(0.2F), BABASSU_PALM1.withChance(0.2F)),
                     BABASSU_PALM1_WITH_VINE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(4, 0.4F, 3))));
     public static final ConfiguredFeature<?, ?> COCAL_FOREST_TREES = register("cocal_forest_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(
-                            SAPUCAIA_TREE1.withChance(0.3F), LARGE_CECROPIA_TREE.withChance(0.2F), PEQUI_TREE.withChance(0.25F),
-                            PEQUI_TREE_WITH_VINE.withChance(0.05F), BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.4F),
+                            DRY_SAPUCAIA_TREE1.withChance(0.3F), LARGE_CECROPIA_TREE.withChance(0.2F), PEQUI_TREE.withChance(0.25F),
+                            PEQUI_TREE_WITH_VINE.withChance(0.05F), BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.4F), OITICICA_TREE.withChance(0.2F),
                             BRAZILLIAN_TIGERWOOD_TREE.withChance(0.35F), FANCY_BACURI_TREE.withChance(0.3F), MEGA_BACURI_TREE.withChance(0.34F),
                             BLACK_SUCUPIRA_TREE.withChance(0.3F), MANGABA_TREE.withChance(0.3F), JENIPAPO_TREE.withChance(0.3F),
                             YELLOW_MOMBIN_TREE.withChance(0.2F)), SOMBREIRO_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
@@ -1758,7 +1766,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
                             CERRADO_CAGAITA_TREE.withChance(0.1895F), YELLOW_MOMBIN_TREE.withChance(0.13F), JENIPAPO_TREE.withChance(0.2F),
                             YELLOW_MOMBIN_TREE_WITH_VINE.withChance(0.0095F), PEQUI_TREE.withChance(0.35F), MANGABA_TREE_WITH_VINE.withChance(0.0003F),
                             WOLF_APPLE_TREE_WITH_VINE.withChance(0.0025F), PEQUI_TREE_WITH_VINE.withChance(0.0005F), CECROPIA_TREE.withChance(0.08F),
-                            CECROPIA_WITH_CAATINGA_PASSIONVINE.withChance(0.0003F)),
+                            CECROPIA_WITH_CAATINGA_PASSIONVINE.withChance(0.0003F), DRY_SAPUCAIA_TREE1.withChance(0.098F)),
                             WOLF_APPLE_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(0, 0.3F, 2))));
     public static final ConfiguredFeature<?, ?> CERRADO_PALM_TREES = register("cerrado_palm_trees",
