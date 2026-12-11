@@ -66,7 +66,7 @@ public class ItemGivingBarkHandler {
 
         if (!world.isRemote) {
 
-            // Give ficus latex
+            // Give latex
             Block.spawnAsEntity(
                     world,
                     pos,
@@ -78,6 +78,35 @@ public class ItemGivingBarkHandler {
             world.setBlockState(
                     pos,
                     ModWood.STRIPPED_LIGHTWOOD_LOG.get()
+                            .getDefaultState()
+            );
+
+
+            // Damage axe
+            if (!player.isCreative()) {
+                held.damageItem(1, player,
+                        p -> p.sendBreakAnimation(event.getHand()));
+            }
+        }
+
+        // Check the jabuticaba fruiting log
+        if (state.getBlock() != WoodGroup.JABUTICABA_FRUITING_LOG.get())
+            return;
+
+        if (!world.isRemote) {
+
+            // Give jabuticana
+            Block.spawnAsEntity(
+                    world,
+                    pos,
+                    new ItemStack(ModItems.JABUTICABA.get())
+            );
+
+
+            // Replace with stripped log
+            world.setBlockState(
+                    pos,
+                    WoodGroup.JABUTICABA_LOG.get()
                             .getDefaultState()
             );
 
