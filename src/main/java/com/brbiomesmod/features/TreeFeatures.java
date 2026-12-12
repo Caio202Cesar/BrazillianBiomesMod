@@ -416,13 +416,15 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new AcaciaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
                     new ForkyTrunkPlacer(5, 2, 2),
                     new TwoLayerFeature(1, 0, 2)))
-                    .setDecorators(ImmutableList.of(Features.Placements.BEES_005_PLACEMENT)).setIgnoreVines().build()));
+                    .setDecorators(ImmutableList.of(Features.Placements.BEES_005_PLACEMENT,
+                            com.brbiomesmod.features.ModFeatures.Placements.DUTCHMAN_PIPE_VINE_PLACEMENT)).setIgnoreVines().build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BRAZILWOOD_FANCY_TREE = register("brazilwood_fancy_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BRAZILWOOD_LOG),
                     new SimpleBlockStateProvider(States.BRAZILWOOD_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
-                    OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                    OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).setDecorators(ImmutableList.of(Features.Placements.BEES_005_PLACEMENT,
+                    com.brbiomesmod.features.ModFeatures.Placements.DUTCHMAN_PIPE_VINE_PLACEMENT)).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BRAZILWOOD_TREE_WITH_PASSIONVINE = register("brazilwood_tree_with_passionvine",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BRAZILWOOD_LOG),
                     new SimpleBlockStateProvider(States.BRAZILWOOD_LEAVES),
@@ -521,22 +523,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
                     OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-
-    //Dutchman Vine Trees
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> DUTCHMAN_VINE_BRAZILWOOD = register("dutchman_vine_brazilwood",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BRAZILWOOD_LOG),
-                    new SimpleBlockStateProvider(States.BRAZILWOOD_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
-                    OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING)
-                    .setDecorators(ImmutableList.of(DutchmanPipeVineDecorator.INSTANCE)).setIgnoreVines().build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> PINK_PEROBA_TREE_WITH_DUTCHMAN_VINE = register("dutchman_vine_pink_peroba",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.PINK_PEROBA_LOG),
-                    new SimpleBlockStateProvider(States.PINK_PEROBA_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(4, 17, 0), new TwoLayerFeature(0, 0, 0,
-                    OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING)
-                    .setDecorators(ImmutableList.of(DutchmanPipeVineDecorator.INSTANCE)).build()));
 
     //Umbu Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> UMBU_TREE = register("umbu_tree",
@@ -800,7 +786,8 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new AcaciaFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(0)),
                     new FancyTrunkPlacer(10, 6, 0),
                     new TwoLayerFeature(1, 1, 2, OptionalInt.of(4)))
-                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines().build())));
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.DUTCHMAN_PIPE_VINE_PLACEMENT))
+                    .setIgnoreVines().build())));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BRAZILLIAN_ROSEWOOD_WITH_PASSIONVINE = register("brazillian_rosewood_with_passionvine",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BRAZILLIAN_ROSEWOOD_LOG),
                     new SimpleBlockStateProvider(States.BRAZILLIAN_ROSEWOOD_LEAVES),
@@ -817,15 +804,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new TwoLayerFeature(1, 1, 2, OptionalInt.of(4)))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines()
                     .setDecorators(ImmutableList.of(PurplePassionFruitVineLeavesDecorator.INSTANCE, PurplePassionFruitVineTrunkDecorator.INSTANCE)).build())));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BRAZILLIAN_ROSEWOOD_WITH_DUTCHMAN_VINE = register("dutchman_vine_brazillian_rosewood",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(
-                    new SimpleBlockStateProvider(TreeFeatures.States.BRAZILLIAN_ROSEWOOD_LOG),
-                    new SimpleBlockStateProvider(States.BRAZILLIAN_ROSEWOOD_LEAVES),
-                    new AcaciaFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(0)),
-                    new FancyTrunkPlacer(6, 10, 0),
-                    new TwoLayerFeature(1, 1, 2, OptionalInt.of(4)))
-                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines()
-                    .setDecorators(ImmutableList.of(DutchmanPipeVineDecorator.INSTANCE)).build())));
 
     //Jabuticaba Trees
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> JABUTICABA_BIG_TREE = register("jabuticaba_big_tree",
@@ -886,13 +864,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
 
     //Black Sucupira Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BLACK_SUCUPIRA_TREE = register("black_sucupira_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BLACK_SUCUPIRA_LOG),
-                    new SimpleBlockStateProvider(States.BLACK_SUCUPIRA_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(3, 11, 0),
-                    new TwoLayerFeature(0, 0, 0,
-                            OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> SMALL_BLACK_SUCUPIRA_TREE = register("small_black_sucupira_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BLACK_SUCUPIRA_LOG),
                     new SimpleBlockStateProvider(States.BLACK_SUCUPIRA_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
@@ -1139,7 +1110,8 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.PURPLEHEART_LEAVES),
                     new JungleFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 2),
                     new MegaJungleTrunkPlacer(10, 2, 19),
-                    new TwoLayerFeature(1, 1, 2))).build()));
+                    new TwoLayerFeature(1, 1, 2))).setDecorators(ImmutableList.of(
+                    com.brbiomesmod.features.ModFeatures.Placements.DUTCHMAN_PIPE_VINE_PLACEMENT)).build()));
 
     //Pequi Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> PEQUI_TREE = register("pequi_tree",
@@ -1262,14 +1234,17 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new MegaBlobFoliagePlacer(FeatureSpread.create(4), FeatureSpread.create(0), 6),
                     new ThinUmbrellaTrunkPlacer(5, 7, 4, 7, 5),
                     new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
-                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setDecorators(ImmutableList.of(
+                            com.brbiomesmod.features.ModFeatures.Placements.DUTCHMAN_PIPE_VINE_PLACEMENT)).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BIG_OITI_TREE = register("big_oiti_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.OITI_LOG),
                     new SimpleBlockStateProvider(States.OITI_LEAVES),
                     new VirginianaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
                     new UmbrellaTrunkPlacer(4, 6, 4, 5, 5),
                     new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
-                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines().build()));
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING)
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.DUTCHMAN_PIPE_VINE_PLACEMENT))
+                    .setIgnoreVines().build()));
 
  /*
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> GRUMIXAMA_TREE = register("grumixama_tree",
@@ -1530,12 +1505,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     YELLOW_MOMBIN_TREE.withChance(0.2F), BRAZILLIAN_TIGERWOOD_TREE.withChance(0.2F), BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.2F)),
                     PINK_PEROBA_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(12, 0.4F, 3))));
-    public static final ConfiguredFeature<?, ?> ATLANTIC_FOREST_TREE_WITH_DUTCHMAN_VINE = register("atlantic_forest_trees_with_dutchman_vine",
-            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of
-                    (DUTCHMAN_VINE_BRAZILWOOD.withChance(0.2F),
-                            PINK_PEROBA_TREE_WITH_DUTCHMAN_VINE.withChance(0.3F)),
-                    BRAZILLIAN_ROSEWOOD_WITH_DUTCHMAN_VINE)).withPlacement(Placement.COUNT_EXTRA
-                    .configure(new AtSurfaceWithExtraConfig(0, 0.5F, 3))));
 
     /*
     public static final ConfiguredFeature<?, ?> SERRA_DO_MAR_FOREST_TREES = register("serra_do_mar_forest_trees",

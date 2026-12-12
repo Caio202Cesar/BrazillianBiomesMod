@@ -1,6 +1,8 @@
 package com.brbiomesmod.features;
 
 import com.brbiomesmod.block.PlantsGroup;
+import com.brbiomesmod.features.TreeDecorators.DutchmanPipeVineDecorator;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.ChileanBellflowerWhiteTrunkDecorator;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;
 import net.minecraft.util.registry.Registry;
@@ -138,6 +140,10 @@ public class ModFeatures implements IFeatureConfig {
         }, () -> {return Feature.RANDOM_PATCH.withConfiguration((new BlockClusterFeatureConfig.Builder(new SimpleBlockStateProvider(States.ANGEL_TRUMPET_ORANGE),
                 new DoublePlantBlockPlacer())).tries(64).preventProjection().build());
         });
+    }
+
+    public static final class Placements {
+        public static final DutchmanPipeVineDecorator DUTCHMAN_PIPE_VINE_PLACEMENT = new DutchmanPipeVineDecorator(0.15F);
     }
 
     public static final class States {
