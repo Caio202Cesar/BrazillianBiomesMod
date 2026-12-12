@@ -182,7 +182,11 @@ public class SilverPepperSapling extends SaplingBlock {
     private static class SilverPepperBush extends Tree {
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.SILVER_PEPPER_BUSH;
+            if (random.nextInt(10) == 0) {
+                return TreeFeatures.SILVER_PEPPER_BUSH;
+            } else {
+                return TreeFeatures.SILVER_PEPPER_TREE;
+            }
         }
     }
 }
