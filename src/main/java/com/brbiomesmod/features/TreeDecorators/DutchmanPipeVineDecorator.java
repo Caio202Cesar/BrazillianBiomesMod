@@ -2,6 +2,7 @@ package com.brbiomesmod.features.TreeDecorators;
 
 import com.brbiomesmod.block.Custom.Vines.AristolochiaVine;
 import com.brbiomesmod.block.PlantsGroup;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.ChileanBellflowerMagentaTrunkDecorator;
 import com.mojang.serialization.Codec;
 import net.minecraft.block.BlockState;
 import net.minecraft.state.BooleanProperty;
@@ -18,8 +19,18 @@ import java.util.Random;
 import java.util.Set;
 
 public class DutchmanPipeVineDecorator extends TreeDecorator {
-    public static final Codec<DutchmanPipeVineDecorator> CODEC = Codec.unit(DutchmanPipeVineDecorator::new);
-    public static final DutchmanPipeVineDecorator INSTANCE = new DutchmanPipeVineDecorator();
+    public static final Codec<DutchmanPipeVineDecorator> CODEC =
+            Codec.floatRange(0.0F, 1.0F)
+                    .fieldOf("probability")
+                    .xmap(DutchmanPipeVineDecorator::new,
+                            decorator -> decorator.probability)
+                    .codec();
+
+    private final float probability;
+
+    public DutchmanPipeVineDecorator(float probability) {
+        this.probability = probability;
+    }
 
     @Override
     protected TreeDecoratorType<?> getDecoratorType() {
@@ -29,6 +40,10 @@ public class DutchmanPipeVineDecorator extends TreeDecorator {
 
     @Override
     public void func_225576_a_(ISeedReader world, Random rand, List<BlockPos> trunkPositions, List<BlockPos> leavesPositions, Set<BlockPos> placed, MutableBoundingBox boundingBox) {
+        if (rand.nextFloat() >= this.probability) {
+            return;
+        }
+
         trunkPositions.forEach((pos) -> {
             if (rand.nextInt(3) > 0) {
                 BlockPos blockpos = pos.west();
@@ -66,13 +81,18 @@ public class DutchmanPipeVineDecorator extends TreeDecorator {
 
     private void placeVine(IWorldGenerationReader world, BlockPos pos, BooleanProperty property, Set<BlockPos> placed, MutableBoundingBox boundingBox) {
         // Get the passion fruit vine default state and apply the directional property.
-        BlockState vineState = PlantsGroup.BRAZILLIAN_DUTCHMAN_PIPE_VINE.get().getDefaultState().with(property, true);
-        // Use our custom helper instead of the vanilla one.
-        this.placeCustomVine(world, pos, vineState, placed, boundingBox);
+        BlockState vineState = PlantsGroup.BRAZILLIAN_DUTCHMAN_PIPE_VINE.get()
+                .getDefaultState().with(property, true);
+
+        placeCustomVine(world, pos, vineState, placed, boundingBox);
+
         int i = 4;
-        for (BlockPos downPos = pos.down(); Feature.isAirAt(world, downPos) && i > 0; --i) {
-            this.placeCustomVine(world, downPos, vineState, placed, boundingBox);
-            downPos = downPos.down();
+
+        for (BlockPos downPos = pos.down();
+             Feature.isAirAt(world, downPos) && i > 0;
+             downPos = downPos.down(), --i) {
+
+            placeCustomVine(world, downPos, vineState, placed, boundingBox);
         }
     }
 }

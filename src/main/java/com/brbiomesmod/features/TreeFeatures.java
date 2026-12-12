@@ -798,14 +798,14 @@ public abstract class TreeFeatures implements IFeatureConfig {
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BRAZILLIAN_ROSEWOOD_LOG),
                     new SimpleBlockStateProvider(States.BRAZILLIAN_ROSEWOOD_LEAVES),
                     new AcaciaFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(0)),
-                    new FancyTrunkPlacer(6, 10, 0),
+                    new FancyTrunkPlacer(10, 6, 0),
                     new TwoLayerFeature(1, 1, 2, OptionalInt.of(4)))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines().build())));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BRAZILLIAN_ROSEWOOD_WITH_PASSIONVINE = register("brazillian_rosewood_with_passionvine",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BRAZILLIAN_ROSEWOOD_LOG),
                     new SimpleBlockStateProvider(States.BRAZILLIAN_ROSEWOOD_LEAVES),
                     new AcaciaFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(0)),
-                    new FancyTrunkPlacer(6, 10, 0),
+                    new FancyTrunkPlacer(10, 6, 0),
                     new TwoLayerFeature(1, 1, 2, OptionalInt.of(4)))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines()
                     .setDecorators(ImmutableList.of(PassionFruitVineLeavesDecorator.INSTANCE, PassionFruitVineTrunkDecorator.INSTANCE)).build())));
@@ -813,7 +813,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BRAZILLIAN_ROSEWOOD_LOG),
                     new SimpleBlockStateProvider(States.BRAZILLIAN_ROSEWOOD_LEAVES),
                     new AcaciaFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(0)),
-                    new FancyTrunkPlacer(6, 10, 0),
+                    new FancyTrunkPlacer(10, 6, 0),
                     new TwoLayerFeature(1, 1, 2, OptionalInt.of(4)))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines()
                     .setDecorators(ImmutableList.of(PurplePassionFruitVineLeavesDecorator.INSTANCE, PurplePassionFruitVineTrunkDecorator.INSTANCE)).build())));
