@@ -12,6 +12,8 @@ import com.brbiomesmod.block.Custom.Log.*;
 import com.brbiomesmod.block.Custom.Saplings.*;
 import com.brbiomesmod.item.ModItemGroup;
 import com.brbiomesmod.item.ModItems;
+import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caioclimates.block.ModBlocks;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TropicalSubtropicalDeciduousBranches;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TropicalSubtropicalDeciduousLeaves;
 import net.minecraft.block.*;
@@ -1113,7 +1115,10 @@ public class TreesGroup {
     //Myrtaceae
     public static final RegistryObject<Block> PITANGA_LEAVES = registerBlock("pitanga_leaves",
             () -> new PitangaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreesGroup.PITANGA_FLOWERING_LEAVES,
+                    TreesGroup.PITANGA_WINTER_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
     public static final RegistryObject<Block> PITANGA_FLOWERING_LEAVES = registerBlock("pitanga_flowering_leaves",
             () -> new PitangaFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
@@ -1127,8 +1132,11 @@ public class TreesGroup {
             () -> new PitangaWinterFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
     public static final RegistryObject<Block> BLACK_PITANGA_LEAVES = registerBlock("pitanga_black_leaves",
-            () -> new BlackPitangaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+            () -> new PitangaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreesGroup.BLACK_PITANGA_FLOWERING_LEAVES,
+                    TreesGroup.BLACK_PITANGA_WINTER_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
     public static final RegistryObject<Block> BLACK_PITANGA_FLOWERING_LEAVES = registerBlock("pitanga_black_flowering_leaves",
             () -> new BlackPitangaFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
