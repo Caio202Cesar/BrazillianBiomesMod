@@ -1,6 +1,8 @@
 package com.brbiomesmod.block.Custom.Leaves;
 
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.brbiomesmod.block.TreesGroup;
+import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -11,10 +13,21 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
+import java.util.function.Supplier;
 
 public class PitangaFloweringLeaves extends LeavesBlock implements IForgeShearable {
-    public PitangaFloweringLeaves(Properties properties) {
+    private final Supplier<Block> fruitingStage;
+    private final Supplier<Block> coolerWinterStage;
+    private final Supplier<Block> frostDamage;
+
+    public PitangaFloweringLeaves(Properties properties,
+                                  Supplier<Block> fruitingStage,
+                                  Supplier<Block> coolerWinterStage,
+                                  Supplier<Block> frostDamage) {
         super(properties);
+        this.fruitingStage = fruitingStage;
+        this.coolerWinterStage = coolerWinterStage;
+        this.frostDamage = frostDamage;
     }
 
 
@@ -37,30 +50,40 @@ public class PitangaFloweringLeaves extends LeavesBlock implements IForgeShearab
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        if (temp <= 0.84F && "WINTER".equals(currentSeason) && random.nextInt(5) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreesGroup.PITANGA_WINTER_FLOWERING_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
+        /// Fruiting patterns
+        //General (late winter to spring)
+        if (fruitingStage != null) {
+            if (random.nextInt(155) == 0) {
+
+                BlockState newState = fruitingStage.get().getDefaultState()
+                        .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                worldIn.setBlockState(pos, newState, 2);
+            }
         }
 
-        //Fruiting in tropical biomes = late wet season
-        if (temp >= 0.9F && "SPRING".equals(currentSeason) && random.nextInt(15) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        /// Winter behavior in temperate biomes
+        if ("WINTER".equals(currentSeason) && random.nextInt(25) == 0 ) {
+            //Zone 9 winter -> leaves goes red
+            if (temp < 0.84F && coolerWinterStage != null) {
 
-            worldIn.setBlockState(pos, TreesGroup.PITANGA_FRUITING_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-        }
+                BlockState newState = coolerWinterStage.get().getDefaultState()
+                        .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
-        //Fruiting in subtropical biomes = summer
-        if (temp <= 0.89F && "SUMMER".equals(currentSeason) && random.nextInt(15) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+                worldIn.setBlockState(pos, newState, 2);
+            }
 
-            worldIn.setBlockState(pos, TreesGroup.PITANGA_FRUITING_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
+            //Zone 8 to bellow -> frost damage
+            else if (temp <= 0.79F && frostDamage != null) {
+
+                BlockState newState = frostDamage.get().getDefaultState()
+                        .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                worldIn.setBlockState(pos, newState, 2);
+            }
         }
     }
 
