@@ -1139,7 +1139,9 @@ public class TreesGroup {
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
     public static final RegistryObject<Block> PITANGA_WINTER_FLOWERING_LEAVES = registerBlock("pitanga_winter_flowering_leaves",
             () -> new PitangaWinterFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+                            .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreesGroup.PITANGA_FLOWERING_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
     //Black pitanga
     public static final RegistryObject<Block> BLACK_PITANGA_LEAVES = registerBlock("pitanga_black_leaves",
             () -> new PitangaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -1166,7 +1168,10 @@ public class TreesGroup {
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
     public static final RegistryObject<Block> BLACK_PITANGA_WINTER_FLOWERING_LEAVES = registerBlock("pitanga_black_winter_flowering_leaves",
             () -> new PitangaWinterFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreesGroup.BLACK_PITANGA_FLOWERING_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
+
     public static final RegistryObject<Block> PITANGA_SAPLING = registerBlock("pitanga_sapling",
             PitangaSapling::new);
     @SuppressWarnings("deprecation")
@@ -1174,6 +1179,7 @@ public class TreesGroup {
             () -> new FlowerPotBlock(TreesGroup.PITANGA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    
     public static final RegistryObject<Block> RIO_GRANDE_CHERRY_LEAVES = registerBlock("rio_grande_cherry_leaves",
             () -> new RioGrandeCherryLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.RIO_GRANDE_CHERRY_FLOWERING_LEAVES));
