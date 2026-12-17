@@ -22,10 +22,15 @@ import java.util.function.Supplier;
 
 public class PitangaFruitingLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> nextStage;
+    private final Supplier<Block> frostDamage;
 
-    public PitangaFruitingLeaves(Properties properties, Supplier<Block> nextStage) {
+    public PitangaFruitingLeaves(Properties properties,
+                                 Supplier<Block> nextStage,
+                                 Supplier<Block> frostDamage) {
         super(properties);
         this.nextStage = nextStage;
+        this.frostDamage = frostDamage;
+
     }
 
     public boolean ticksRandomly(BlockState state) {
@@ -47,106 +52,41 @@ public class PitangaFruitingLeaves extends LeavesBlock implements IForgeShearabl
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        //If the biome is tropical
-        if (temp >= 0.9F && "SUMMER".equals(currentSeason) && nextStage != null && random.nextInt(10) == 0) {
-
-            int dropCount = 1 + random.nextInt(3);
-
-            ItemStack itemStack = new ItemStack(ModItems.PITANGA.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-        BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+        /// Dropping Fruit
+        if (nextStage != null) {
+           if (random.nextInt(58) == 0) {
+                int dropCount = 1 + random.nextInt(3);
 
-            worldIn.setBlockState(pos, newState, 2);
+                ItemStack itemStack = new ItemStack(ModItems.PITANGA.get(), dropCount);
+                ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
+
+                worldIn.addEntity(itemEntity);
+
+                BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                worldIn.setBlockState(pos, newState, 2);
+            }
+
+           if (temp < 0.89F && "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
+               int dropCount = 1 + random.nextInt(3);
+
+               ItemStack itemStack = new ItemStack(ModItems.PITANGA.get(), dropCount);
+               ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
+
+               worldIn.addEntity(itemEntity);
+
+               BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+               worldIn.setBlockState(pos, newState, 2);
+           }
         }
 
-        if (temp >= 0.9F && "FALL".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
+        /// Frost Damage
+        if (temp < 0.8F && "WINTER".equals(currentSeason) && frostDamage != null && random.nextInt(25) == 0) {
 
-            int dropCount = 1 + random.nextInt(3);
-
-            ItemStack itemStack = new ItemStack(ModItems.PITANGA.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-        }
-
-        if (temp >= 0.9F && "WINTER".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
-
-            int dropCount = 1 + random.nextInt(3);
-
-            ItemStack itemStack = new ItemStack(ModItems.PITANGA.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-        }
-
-        //If the biome is subtropical
-        if (temp <= 0.89F && "FALL".equals(currentSeason) && nextStage != null && random.nextInt(10) == 0) {
-
-            int dropCount = 1 + random.nextInt(3);
-
-            ItemStack itemStack = new ItemStack(ModItems.PITANGA.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-        }
-
-        if (temp <= 0.89F && "WINTER".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
-
-            int dropCount = 1 + random.nextInt(3);
-
-            ItemStack itemStack = new ItemStack(ModItems.PITANGA.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-        }
-
-        if (temp <= 0.89F && "SPRING".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
-
-            int dropCount = 1 + random.nextInt(3);
-
-            ItemStack itemStack = new ItemStack(ModItems.PITANGA.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+            BlockState newState = frostDamage.get().getDefaultState()
+                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
         }

@@ -103,7 +103,7 @@ public class PitangaLeaves extends LeavesBlock implements IForgeShearable {
             }
 
             //Zone 8 to bellow -> frost damage
-            else if (temp <= 0.79F && frostDamage != null) {
+            else if (temp < 0.8F && frostDamage != null) {
 
                 BlockState newState = frostDamage.get().getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
