@@ -29,9 +29,6 @@ public class ModDefaultBiomeFeatures {
     public static void withGuaranaShrubs(BiomeGenerationSettings.Builder builder) {
         builder.withFeature(GenerationStage.Decoration.VEGETAL_DECORATION, TreeFeatures.GUARANA_SHRUB);
     }
-    public static void withDutchmanVineTrees(BiomeGenerationSettings.Builder builder) {
-        builder.withFeature(GenerationStage.Decoration.VEGETAL_DECORATION, TreeFeatures.ATLANTIC_FOREST_TREE_WITH_DUTCHMAN_VINE);
-    }
     public static void withAtlanticForestPalms(BiomeGenerationSettings.Builder builder) {
         builder.withFeature(GenerationStage.Decoration.VEGETAL_DECORATION, TreeFeatures.ATLANTIC_FOREST_PALMS);
     }
