@@ -123,11 +123,7 @@ public class JabuticabaSapling extends SaplingBlock {
     private static class JabuticabaTree extends BigTree {
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            if (random.nextInt(10) == 0) {
-                return TreeFeatures.JABUTICABA_FANCY_TREE;
-            } else {
-                return TreeFeatures.JABUTICABA_TREE;
-            }
+            return TreeFeatures.JABUTICABA_TREE;
         }
 
         /**
