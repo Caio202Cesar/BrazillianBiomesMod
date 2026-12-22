@@ -1,8 +1,10 @@
 package com.brbiomesmod.features;
 
 import com.brbiomesmod.block.PlantsGroup;
+import com.brbiomesmod.features.TreeDecorators.CaatingaPassionFruitVineDecorator;
 import com.brbiomesmod.features.TreeDecorators.DutchmanPipeVineDecorator;
-import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.ChileanBellflowerWhiteTrunkDecorator;
+import com.brbiomesmod.features.TreeDecorators.PassionFruitVineDecorator;
+import com.brbiomesmod.features.TreeDecorators.PurplePassionFruitVineDecorator;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;
 import net.minecraft.util.registry.Registry;
@@ -144,6 +146,9 @@ public class ModFeatures implements IFeatureConfig {
 
     public static final class Placements {
         public static final DutchmanPipeVineDecorator DUTCHMAN_PIPE_VINE_PLACEMENT = new DutchmanPipeVineDecorator(0.15F);
+        public static final PurplePassionFruitVineDecorator PURPLE_PASSION_FRUIT_PLACEMENT = new PurplePassionFruitVineDecorator(0.15F);
+        public static final PassionFruitVineDecorator PASSION_FRUIT_PLACEMENT = new PassionFruitVineDecorator(0.15F);
+        public static final CaatingaPassionFruitVineDecorator CAATINGA_PASSION_FRUIT_PLACEMENT = new CaatingaPassionFruitVineDecorator(0.15F);
     }
 
     public static final class States {
