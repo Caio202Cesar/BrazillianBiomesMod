@@ -1,10 +1,10 @@
 package com.brbiomesmod.features.TreeDecorators;
 
-import com.brbiomesmod.block.Custom.Vines.PassionfruitVine;
 import com.brbiomesmod.block.Custom.Vines.PurplePassionfruitVine;
 import com.brbiomesmod.block.PlantsGroup;
 import com.mojang.serialization.Codec;
 import net.minecraft.block.BlockState;
+import net.minecraft.block.VineBlock;
 import net.minecraft.state.BooleanProperty;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MutableBoundingBox;
@@ -18,18 +18,22 @@ import java.util.List;
 import java.util.Random;
 import java.util.Set;
 
-public class PurplePassionFruitVineTrunkDecorator extends TreeDecorator {
-    public static final Codec<PurplePassionFruitVineTrunkDecorator> CODEC = Codec.unit(PurplePassionFruitVineTrunkDecorator::new);
-    public static final PurplePassionFruitVineTrunkDecorator INSTANCE = new PurplePassionFruitVineTrunkDecorator();
+public class PurplePassionFruitVineDecorator extends TreeDecorator {
+    public static final Codec<PurplePassionFruitVineDecorator> CODEC = Codec.unit(PurplePassionFruitVineDecorator::new);
+    public static final PurplePassionFruitVineDecorator INSTANCE = new PurplePassionFruitVineDecorator();
 
     @Override
     protected TreeDecoratorType<?> getDecoratorType() {
         // Return your registered type. Replace with your custom type if desired.
-        return ModTreeDecorators.TRUNK_PURPLE_PASSIONVINE_DECORATOR.get();
+        return ModTreeDecorators.PURPLE_PASSIONVINE_DECORATOR.get();
     }
 
     @Override
-    public void func_225576_a_(ISeedReader world, Random rand, List<BlockPos> trunkPositions, List<BlockPos> leavesPositions, Set<BlockPos> placed, MutableBoundingBox boundingBox) {
+    public void func_225576_a_(ISeedReader world, Random rand,
+                               List<BlockPos> trunkPositions,
+                               List<BlockPos> leavesPositions,
+                               Set<BlockPos> placed, MutableBoundingBox boundingBox) {
+
         trunkPositions.forEach((pos) -> {
             if (rand.nextInt(3) > 0) {
                 BlockPos blockpos = pos.west();
@@ -53,6 +57,33 @@ public class PurplePassionFruitVineTrunkDecorator extends TreeDecorator {
                 BlockPos blockpos3 = pos.south();
                 if (Feature.isAirAt(world, blockpos3)) {
                     this.placeVine(world, blockpos3, PurplePassionfruitVine.NORTH, placed, boundingBox);
+                }
+            }
+        });
+
+        leavesPositions.forEach((leafPos) -> {
+            if (rand.nextInt(4) == 0) {
+                BlockPos target = leafPos.west();
+                if (Feature.isAirAt(world, target)) {
+                    this.placeVine(world, target, VineBlock.EAST, placed, boundingBox);
+                }
+            }
+            if (rand.nextInt(4) == 0) {
+                BlockPos target = leafPos.east();
+                if (Feature.isAirAt(world, target)) {
+                    this.placeVine(world, target, VineBlock.WEST, placed, boundingBox);
+                }
+            }
+            if (rand.nextInt(4) == 0) {
+                BlockPos target = leafPos.north();
+                if (Feature.isAirAt(world, target)) {
+                    this.placeVine(world, target, VineBlock.SOUTH, placed, boundingBox);
+                }
+            }
+            if (rand.nextInt(4) == 0) {
+                BlockPos target = leafPos.south();
+                if (Feature.isAirAt(world, target)) {
+                    this.placeVine(world, target, VineBlock.NORTH, placed, boundingBox);
                 }
             }
         });

@@ -17,23 +17,44 @@ import java.util.List;
 import java.util.Random;
 import java.util.Set;
 
-public class CaatingaPassionFruitVineLeavesDecorator extends TreeDecorator {
-    // Create a unit codec for this decorator.
-    public static final Codec<CaatingaPassionFruitVineLeavesDecorator> CODEC = Codec.unit(CaatingaPassionFruitVineLeavesDecorator::new);
-    public static final CaatingaPassionFruitVineLeavesDecorator INSTANCE = new CaatingaPassionFruitVineLeavesDecorator();
+public class CaatingaPassionFruitVineDecorator extends TreeDecorator {
+    public static final Codec<CaatingaPassionFruitVineDecorator> CODEC = Codec.unit(CaatingaPassionFruitVineDecorator::new);
+    public static final CaatingaPassionFruitVineDecorator INSTANCE = new CaatingaPassionFruitVineDecorator();
 
     @Override
     protected TreeDecoratorType<?> getDecoratorType() {
-        // Return your registered TreeDecoratorType – ensure you've registered it with your mod's modid.
         return ModTreeDecorators.CAATINGA_PASSIONVINE_DECORATOR.get();
     }
 
-    /**
-     * This method is called during tree decoration.
-     * p_225576_3_ is typically the trunk positions (unused here), while p_225576_4_ is the list of leaves positions.
-     */
     @Override
     public void func_225576_a_(ISeedReader world, Random rand, List<BlockPos> trunkPositions, List<BlockPos> leavesPositions, Set<BlockPos> placed, MutableBoundingBox boundingBox) {
+        trunkPositions.forEach((pos) -> {
+            if (rand.nextInt(3) > 0) {
+                BlockPos blockpos = pos.west();
+                if (Feature.isAirAt(world, blockpos)) {
+                    this.placeVine(world, blockpos, CaatingaPassionfruitVine.EAST, placed, boundingBox);
+                }
+            }
+            if (rand.nextInt(3) > 0) {
+                BlockPos blockpos1 = pos.east();
+                if (Feature.isAirAt(world, blockpos1)) {
+                    this.placeVine(world, blockpos1, CaatingaPassionfruitVine.WEST, placed, boundingBox);
+                }
+            }
+            if (rand.nextInt(3) > 0) {
+                BlockPos blockpos2 = pos.north();
+                if (Feature.isAirAt(world, blockpos2)) {
+                    this.placeVine(world, blockpos2, CaatingaPassionfruitVine.SOUTH, placed, boundingBox);
+                }
+            }
+            if (rand.nextInt(3) > 0) {
+                BlockPos blockpos3 = pos.south();
+                if (Feature.isAirAt(world, blockpos3)) {
+                    this.placeVine(world, blockpos3, CaatingaPassionfruitVine.NORTH, placed, boundingBox);
+                }
+            }
+        });
+
         leavesPositions.forEach((leafPos) -> {
             if (rand.nextInt(4) == 0) {
                 BlockPos target = leafPos.west();
