@@ -2,11 +2,11 @@
   "type": "minecraft:block",
   "pools": [
     {
-      "rolls": 1.0,
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "brbiomesmod:gray_planks"
+          "name": "brbiomesmod:african_ebony_fence"
         }
       ]
     }

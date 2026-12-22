@@ -6,11 +6,11 @@
   ],
   "key": {
     "#": {
-      "item": "brbiomesmod:gray_planks"
+      "item": "brbiomesmod:african_ebony_planks"
     }
   },
   "result": {
-    "item": "brbiomesmod:gray_slab",
+    "item": "brbiomesmod:african_ebony_slab",
     "count": 6
   }
 }

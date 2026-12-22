@@ -10,10 +10,10 @@
       "item": "minecraft:stick"
     },
     "W": {
-      "item": "brbiomesmod:gray_planks"
+      "item": "brbiomesmod:african_ebony_planks"
     }
   },
   "result": {
-    "item": "brbiomesmod:gray_fence_gate"
+    "item": "brbiomesmod:african_ebony_fence_gate"
   }
 }

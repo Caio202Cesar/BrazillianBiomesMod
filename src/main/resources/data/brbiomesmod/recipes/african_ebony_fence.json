@@ -10,11 +10,11 @@
       "item": "minecraft:stick"
     },
     "W": {
-      "item": "brbiomesmod:gray_planks"
+      "item": "brbiomesmod:african_ebony_planks"
     }
   },
   "result": {
-    "item": "brbiomesmod:gray_fence",
+    "item": "brbiomesmod:african_ebony_fence",
     "count": 3
   }
 }
