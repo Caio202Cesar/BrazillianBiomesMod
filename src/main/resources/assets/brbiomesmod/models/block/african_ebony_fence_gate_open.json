@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/template_fence_gate_open",
   "textures": {
-    "texture": "brbiomesmod:block/sharinga_planks"
+    "texture": "brbiomesmod:block/african_ebony_planks"
   }
 }

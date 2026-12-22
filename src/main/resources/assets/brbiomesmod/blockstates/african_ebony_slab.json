@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "brbiomesmod:block/african_ebony_slab"
+    },
+    "type=double": {
+      "model": "brbiomesmod:block/african_ebony_planks"
+    },
+    "type=top": {
+      "model": "brbiomesmod:block/african_ebony_slab_top"
+    }
+  }
+}
