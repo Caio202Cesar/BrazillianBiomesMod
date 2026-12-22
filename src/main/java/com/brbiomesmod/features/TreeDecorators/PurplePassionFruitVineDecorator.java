@@ -19,8 +19,19 @@ import java.util.Random;
 import java.util.Set;
 
 public class PurplePassionFruitVineDecorator extends TreeDecorator {
-    public static final Codec<PurplePassionFruitVineDecorator> CODEC = Codec.unit(PurplePassionFruitVineDecorator::new);
-    public static final PurplePassionFruitVineDecorator INSTANCE = new PurplePassionFruitVineDecorator();
+
+    public static final Codec<PurplePassionFruitVineDecorator> CODEC =
+            Codec.floatRange(0.0F, 1.0F)
+                    .fieldOf("probability")
+                    .xmap(PurplePassionFruitVineDecorator::new,
+                            decorator -> decorator.probability)
+                    .codec();
+
+    private final float probability;
+
+    public PurplePassionFruitVineDecorator(float probability) {
+        this.probability = probability;
+    }
 
     @Override
     protected TreeDecoratorType<?> getDecoratorType() {

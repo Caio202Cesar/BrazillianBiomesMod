@@ -24,8 +24,6 @@ public class ModTreeDecorators {
             TREE_DECORATORS.register("caatinga_passionvine_decorator",
                     () -> new TreeDecoratorType<>(CaatingaPassionFruitVineDecorator.CODEC));
 
-
-
     public static final RegistryObject<TreeDecoratorType<DutchmanPipeVineDecorator>> DUTCHMAN_PIPE_VINE_DECORATOR =
             TREE_DECORATORS.register("dutchman_pipe_vine_decorator",
                     () -> new TreeDecoratorType<>(DutchmanPipeVineDecorator.CODEC));
