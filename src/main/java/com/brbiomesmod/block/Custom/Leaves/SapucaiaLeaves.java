@@ -22,14 +22,7 @@ public class SapucaiaLeaves extends LeavesBlock implements IForgeShearable {
         return true;
     }
 
-    /**
-     * Performs a random tick on a block.
-     *
-     * @param state
-     * @param worldIn
-     * @param pos
-     * @param random
-     */
+    //Produce less in subtropical climates
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
