@@ -432,16 +432,9 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.JUA_LEAVES),
                     new DarkOakFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
                     new DarkOakTrunkPlacer(3, 4, 1),
-                    new TwoLayerFeature(1, 0, 1))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> JUA_TREE_WITH_PASSIONVINE = register("jua_tree_with_passionvine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.JUA_LOG),
-                    new SimpleBlockStateProvider(States.JUA_LEAVES),
-                    new DarkOakFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
-                    new DarkOakTrunkPlacer(3, 4, 1),
                     new TwoLayerFeature(1, 0, 1)))
-                    .setDecorators(ImmutableList.of(CaatingaPassionFruitVineDecorator.INSTANCE,
-                            CaatingaPassionFruitVineTrunkDecorator.INSTANCE)).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.CAATINGA_PASSION_FRUIT_PLACEMENT))
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Brazillian Sassafras Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BRAZILLIAN_SASSAFRAS_TREE = register("brazillian_sassafras_tree",
@@ -456,15 +449,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
                     OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?>  BRAZILLIAN_SASSAFRAS_TREE_WITH_PURPLE_PASSIONVINE =
-            register("brazillian_sassafras_fancy_tree_with_purple_passionvine",
-                    Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.LAUREL_LOG),
-                            new SimpleBlockStateProvider(States.BRAZILLIAN_SASSAFRAS_LEAVES),
-                            new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                            new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
-                            OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING)
-                            .setDecorators(ImmutableList.of(PurplePassionFruitVineLeavesDecorator.INSTANCE,
-                                    PurplePassionFruitVineTrunkDecorator.INSTANCE)).build()));
 
     //Canela-preta (Ocotea catharinensis)
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?>  CANELA_PRETA_TREE = register("canela_preta_tree",
@@ -472,37 +456,25 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.CANELA_PRETA_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(4, 17, 0), new TwoLayerFeature(0, 0, 0,
-                    OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?>  CANELA_PRETA_TREE_WITH_PASSIONVINE = register("canela_preta_tree_with_passionvine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.LAUREL_LOG),
-                    new SimpleBlockStateProvider(States.CANELA_PRETA_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(4, 17, 0), new TwoLayerFeature(0, 0, 0,
                     OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING)
-                    .setDecorators(ImmutableList.of(PurplePassionFruitVineLeavesDecorator.INSTANCE,
-                            PurplePassionFruitVineTrunkDecorator.INSTANCE)).build()));
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT)).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> MEGA_CANELA_PRETA_TREE2 = register("mega_canela_preta_tree2",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.LAUREL_LOG),
                     new SimpleBlockStateProvider(States.CANELA_PRETA_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new MegaJungleTrunkPlacer(8, 16, 8),
-                    new TwoLayerFeature(2, 0, 1))).build()));
+                    new TwoLayerFeature(2, 0, 1)))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT)).build()));
 
 
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?>  LAUREL_GUAIKA_TREE = register("laurel_guaika_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.LAUREL_LOG),
                     new SimpleBlockStateProvider(States.LAUREL_GUAIKA_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
-                    OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?>  LAUREL_GUAIKA_TREE_WITH_PASSIONVINE = register("laurel_guaika_tree_with_passionvine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.LAUREL_LOG),
-                    new SimpleBlockStateProvider(States.LAUREL_GUAIKA_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
-                    OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING)
-                    .setDecorators(ImmutableList.of(PurplePassionFruitVineLeavesDecorator.INSTANCE,
-                            PurplePassionFruitVineTrunkDecorator.INSTANCE)).build()));
+                    new FancyTrunkPlacer(3, 11, 0),
+                    new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> NECTANDRA_MEGAPOTAMICA_TREE = register("nectandra_megapotamica_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.LAUREL_LOG),
@@ -516,7 +488,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0),
                     new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
-                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPKEA_PASSION_FRUIT_PLACEMENT))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Umbu Tree
