@@ -43,21 +43,18 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(TreeFeatures.States.CASHEW_LEAVES),
                     new BushFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0), 3),
                     new MegaJungleTrunkPlacer(4, 2, 0),
-                    new TwoLayerFeature(1, 0, 1))).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CASHEW_TREE_WITH_PASSIONVINE = register("cashew_shrub_with_passionvine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CASHEW_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.CASHEW_LEAVES),
-                    new BushFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0), 3),
-                    new MegaJungleTrunkPlacer(4, 2, 0),
-                    new TwoLayerFeature(1, 0, 1))).setDecorators(ImmutableList.of(
-                    CaatingaPassionFruitVineDecorator.INSTANCE, CaatingaPassionFruitVineTrunkDecorator.INSTANCE)).build()));
+                    new TwoLayerFeature(1, 0, 1)))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> MEGA_CASHEW_TREE = register("mega_cashew_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CASHEW_LOG),
                     new SimpleBlockStateProvider(States.CASHEW_LEAVES),
                     new VirginianaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
                     new UmbrellaTrunkPlacer(2, 5, 3, 5, 7),
                     new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
-                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING)
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .build()));
 
 
     //Acai Palm
@@ -80,13 +77,17 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(TreeFeatures.States.BABASSU_LEAVES),
                     new CanaryDateFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
                     new StraightTrunkPlacer(16, 8, 0),
-                    new TwoLayerFeature(1, 0, 1))).build()));
+                    new TwoLayerFeature(1, 0, 1)))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BABASSU_PALM2 = register("babassu_palm2",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BABASSU_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.BABASSU_LEAVES),
                     new BabassuFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
                     new StraightTrunkPlacer(16, 8, 0),
-                    new TwoLayerFeature(1, 0, 1))).build()));
+                    new TwoLayerFeature(1, 0, 1)))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BABASSU_PALM1_ZONE11 = register("babassu_palm1_zone11",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BABASSU_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.BABASSU_LEAVES),
@@ -99,13 +100,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new BabassuFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
                     new StraightTrunkPlacer(6, 8, 0),
                     new TwoLayerFeature(1, 0, 1))).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BABASSU_PALM1_WITH_VINE = register("babassu_palm1_with_vine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BABASSU_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.BABASSU_LEAVES),
-                    new CanaryDateFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
-                    new StraightTrunkPlacer(16, 8, 0),
-                    new TwoLayerFeature(1, 0, 1))).setDecorators(ImmutableList.of(
-                    CaatingaPassionFruitVineDecorator.INSTANCE, CaatingaPassionFruitVineTrunkDecorator.INSTANCE)).build()));
 
     //Queen Palm
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> QUEEN_PALM = register("queen_palm",
@@ -128,13 +122,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new JellyPalmFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
                     new StraightTrunkPlacer(10, 4, 0),
                     new TwoLayerFeature(1, 0, 1))).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> JELLY_PALM_CAATINGA_PASSIONFLOWER = register("jelly_palm_caatinga_passionflower",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.JELLY_PALM_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.JELLY_PALM_LEAVES),
-                    new JellyPalmFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
-                    new StraightTrunkPlacer(6, 4, 0),
-                    new TwoLayerFeature(1, 0, 1))).setDecorators(ImmutableList.of(
-                    CaatingaPassionFruitVineDecorator.INSTANCE, CaatingaPassionFruitVineTrunkDecorator.INSTANCE)).build()));
 
     //Carnauba Palm
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CARNAUBA_PALM = register("carnauba_palm",
@@ -142,14 +129,9 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(TreeFeatures.States.CARNAUBA_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new StraightTrunkPlacer(15, 2, 0),
-                    new TwoLayerFeature(1, 0, 1))).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CARNAUBA_PALM_WITH_PASSIONVINE = register("carnauba_palm_passionvine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CARNAUBA_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.CARNAUBA_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
-                    new StraightTrunkPlacer(15, 2, 0),
-                    new TwoLayerFeature(1, 0, 1))).setDecorators(ImmutableList.of(
-                    CaatingaPassionFruitVineDecorator.INSTANCE, CaatingaPassionFruitVineTrunkDecorator.INSTANCE)).setIgnoreVines().build()));
+                    new TwoLayerFeature(1, 0, 1)))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.CAATINGA_PASSION_FRUIT_PLACEMENT))
+                    .build()));
 
     //Kapok Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> KAPOK_TREE = register("kapok_tree",
@@ -180,13 +162,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new AcaciaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
                     new ForkyTrunkPlacer(4, 2, 0),
                     new TwoLayerFeature(1, 0, 1))).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BLACK_JUREMA_TREE_WITH_PASSIONVINE = register("black_jurema_tree_passionvine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BLACK_JUREMA_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.BLACK_JUREMA_LEAVES),
-                    new AcaciaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
-                    new ForkyTrunkPlacer(4, 2, 0),
-                    new TwoLayerFeature(1, 0, 1))).setDecorators(ImmutableList.of(
-                    CaatingaPassionFruitVineDecorator.INSTANCE, CaatingaPassionFruitVineTrunkDecorator.INSTANCE)).build()));
 
     ///Ipe Trees
     //Yellow
@@ -266,8 +241,10 @@ public abstract class TreeFeatures implements IFeatureConfig {
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.ILEX_LOG),
                     new SimpleBlockStateProvider(States.YERBA_MATE_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
-                    OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                    new FancyTrunkPlacer(3, 11, 0),
+                    new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Bracatinga
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BRACATINGA_TREE = register("bracatinga_tree",
@@ -276,7 +253,9 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(4, 17, 0),
                     new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
-                    .setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                    .setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING)
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .build()));
 
     //Feijoa Shrub
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> FEIJOA_SHRUB = register("feijoa_shrub",
@@ -284,7 +263,9 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.FEIJOA_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 2),
                     new StraightTrunkPlacer(2, 1, 0),
-                    new TwoLayerFeature(1, 0, 1))).setIgnoreVines().build()));
+                    new TwoLayerFeature(1, 0, 1))).setIgnoreVines()
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .build()));
 
 
     //Cambuci Tree
@@ -293,16 +274,9 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.CAMBUCI_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0),
-                    new TwoLayerFeature(0, 0, 0,
-                    OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CAMBUCI_TREE_WITH_PASSIONVINE = register("cambuci_tree_with_passionvine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.MYRTACEAE_LOG),
-                    new SimpleBlockStateProvider(States.CAMBUCI_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
-                    new FancyTrunkPlacer(3, 11, 0),
-                    new TwoLayerFeature(0, 0, 0,
-                            OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING)
-                    .setDecorators(ImmutableList.of(PurplePassionFruitVineLeavesDecorator.INSTANCE, PurplePassionFruitVineTrunkDecorator.INSTANCE)).build()));
+                    new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
+                    .setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Cambuci Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> ACOITA_CAVALO_TREE = register("acoita_cavalo_tree",
@@ -312,7 +286,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new FancyTrunkPlacer(3, 11, 0),
                     new TwoLayerFeature(0, 0, 0,
                             OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-
 
     //Peruvian Pepper Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> PERUVIAN_PEPPER_TREE = register("peruvian_pepper_tree",
@@ -356,14 +329,8 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.MANGABA_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new ForkyTrunkPlacer(4, 2, 0),
-                    new TwoLayerFeature(1, 0, 1))).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> MANGABA_TREE_WITH_VINE = register("mangaba_tree_with_vine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.MANGABA_LOG),
-                    new SimpleBlockStateProvider(States.MANGABA_LEAVES),
-                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
-                    new ForkyTrunkPlacer(4, 2, 0),
                     new TwoLayerFeature(1, 0, 1))).setDecorators(ImmutableList.of(
-                    CaatingaPassionFruitVineDecorator.INSTANCE, CaatingaPassionFruitVineTrunkDecorator.INSTANCE)).build()));
+                    com.brbiomesmod.features.ModFeatures.Placements.CAATINGA_PASSION_FRUIT_PLACEMENT)).build()));
 
     //Wolf Apple Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> WOLF_APPLE_TREE = register("wolf_apple_tree",
@@ -371,14 +338,8 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.WOLF_APPLE_LEAVES),
                     new AcaciaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
                     new ForkyTrunkPlacer(4, 2, 0),
-                    new TwoLayerFeature(1, 0, 1))).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> WOLF_APPLE_TREE_WITH_VINE = register("wolf_apple_tree_with_vine",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.WOLF_APPLE_LOG),
-                    new SimpleBlockStateProvider(States.WOLF_APPLE_LEAVES),
-                    new AcaciaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
-                    new ForkyTrunkPlacer(4, 2, 0),
                     new TwoLayerFeature(1, 0, 1))).setDecorators(ImmutableList.of(
-                    CaatingaPassionFruitVineDecorator.INSTANCE, CaatingaPassionFruitVineTrunkDecorator.INSTANCE)).build()));
+                    com.brbiomesmod.features.ModFeatures.Placements.CAATINGA_PASSION_FRUIT_PLACEMENT)).build()));
 
     //Brazilnut Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BRAZILNUT_TREE = register("brazilnut_tree",
@@ -463,8 +424,8 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new SimpleBlockStateProvider(States.CANELA_PRETA_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new MegaJungleTrunkPlacer(8, 16, 8),
-                    new TwoLayerFeature(2, 0, 1)))
-                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT)).build()));
+                    new TwoLayerFeature(2, 0, 1))).setDecorators(ImmutableList.of
+                            (com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT)).build()));
 
 
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?>  LAUREL_GUAIKA_TREE = register("laurel_guaika_tree",
@@ -528,7 +489,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0),
                     new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
-                    .setDecorators(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT)
+                    .setDecorators(ImmutableList.of(com.brbiomesmod.features.ModFeatures.Placements.PURPLE_PASSION_FRUIT_PLACEMENT))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Pitanga Trees
@@ -1279,33 +1240,16 @@ public abstract class TreeFeatures implements IFeatureConfig {
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(JUSSARA_PALM.withChance(0.5F)),
                     QUEEN_PALM)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(7, 0.1F, 1))));
-    public static final ConfiguredFeature<?, ?> ATLANTIC_FOREST_TREES = register("atlantic_forest_trees",
-            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(BRAZILLIAN_ROSEWOOD_WITH_PASSIONVINE.withChance(0.5F),
-                            CECROPIA_WITH_PASSIONVINE.withChance(0.3F), SAPUCAIA_TREE1.withChance(0.3F),
-                            SILVER_CECROPIA_WITH_PASSIONVINE.withChance(0.17F), BRAZILWOOD_TREE_WITH_PASSIONVINE.withChance(0.5F),
-                             MANACA_WITH_PASSIONVINE.withChance(0.1F)),
-                            PINK_PEROBA_TREE_WITH_PASSIONFRUIT)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
-                    .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(0, 0.5F, 3))));
-
-
-    public static final ConfiguredFeature<?, ?> ATLANTIC_FOREST_TREES_WITH_PURPLE_PASSIONVINE = register("purple_passionvine_atlantic_forest_trees",
-            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(
-                    BRAZILLIAN_ROSEWOOD_WITH_PUPRLE_PASSIONVINE.withChance(0.5F),
-                            BRAZILLIAN_SASSAFRAS_TREE_WITH_PURPLE_PASSIONVINE.withChance(0.3F), CECROPIA_WITH_PURPLE_PASSIONVINE.withChance(0.3F),
-                            SILVER_CECROPIA_WITH_PURPLE_PASSIONVINE.withChance(0.17F),
-                            SAPUCAIA_TREE1.withChance(0.3F), MANACA_WITH_PURPLE_PASSIONVINE.withChance(0.1F)),
-                            PINK_PEROBA_TREE_WITH_PURPLE_PASSIONFRUIT)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
-                    .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(0, 0.5F, 3))));
 
     public static final ConfiguredFeature<?, ?> ATLANTIC_FOREST_UPPER_TREES = register("atlantic_forest_upper_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(CECROPIA_TREE.withChance(0.2F),
-                    WHITE_JEQUITIBA_TREE.withChance(0.2F), GUAPURUVU_TREE.withChance(0.2F), MANACA_FANCY_TREE.withChance(0.2F),
+                    WHITE_JEQUITIBA_TREE.withChance(0.02F), GUAPURUVU_TREE.withChance(0.2F), MANACA_FANCY_TREE.withChance(0.2F),
                     MANACA_TREE.withChance(0.2F), SILVER_CECROPIA_TREE.withChance(0.2F), BLACK_SUCUPIRA_TREE.withChance(0.2F),
                     SAPUCAIA_TREE1.withChance(0.3F), BRAZILLIAN_ROSEWOOD_TREE.withChance(0.2F), BRAZILWOOD_TREE.withChance(0.2F),
                     BRAZILWOOD_FANCY_TREE.withChance(0.2F), JENIPAPO_TREE.withChance(0.2F), PURPLEHEART_TREE.withChance(0.2F),
                     YELLOW_MOMBIN_TREE.withChance(0.2F), BRAZILLIAN_TIGERWOOD_TREE.withChance(0.2F), BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.2F)),
                     PINK_PEROBA_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
-                    .configure(new AtSurfaceWithExtraConfig(12, 0.4F, 3))));
+                    .configure(new AtSurfaceWithExtraConfig(30, 0.4F, 3))));
 
     /*
     public static final ConfiguredFeature<?, ?> SERRA_DO_MAR_FOREST_TREES = register("serra_do_mar_forest_trees",
@@ -1379,20 +1323,19 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     .configure(new AtSurfaceWithExtraConfig(50, 0.1F, 1))));//Add pupunha too
     public static final ConfiguredFeature<?, ?> AMAZON_EDGE_PALMS = register("amazon_edge_palms",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(BABASSU_PALM2.withChance(0.6F),
-                    BABASSU_PALM1.withChance(0.6F)), BABASSU_PALM1_WITH_VINE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
+                    BABASSU_PALM1.withChance(0.6F)), BURITI_PALM)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(3, 0.1F, 1))));
 
     //Mata dos cocais
     public static final ConfiguredFeature<?, ?> COCAL_FOREST_PALMS = register("cocal_forest_palms",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(BURITI_PALM.withChance(0.2F),
-                    BURITI_PALM_WITH_VINE.withChance(0.2F),  BABASSU_PALM2.withChance(0.2F),
-                    CARNAUBA_PALM.withChance(0.2F), CARNAUBA_PALM_WITH_PASSIONVINE.withChance(0.2F), BABASSU_PALM1.withChance(0.2F)),
-                    BABASSU_PALM1_WITH_VINE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
+                 BABASSU_PALM2.withChance(0.2F), CARNAUBA_PALM.withChance(0.2F), BABASSU_PALM1.withChance(0.2F), BABASSU_PALM1_ZONE11.withChance(0.2F)),
+                    BABASSU_PALM2_ZONE11)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(4, 0.4F, 3))));
     public static final ConfiguredFeature<?, ?> COCAL_FOREST_TREES = register("cocal_forest_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(
                             DRY_SAPUCAIA_TREE1.withChance(0.3F), LARGE_CECROPIA_TREE.withChance(0.2F), PEQUI_TREE.withChance(0.25F),
-                            PEQUI_TREE_WITH_VINE.withChance(0.05F), BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.4F), OITICICA_TREE.withChance(0.2F),
+                             BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.4F), OITICICA_TREE.withChance(0.2F),
                             BRAZILLIAN_TIGERWOOD_TREE.withChance(0.35F), FANCY_BACURI_TREE.withChance(0.3F), MEGA_BACURI_TREE.withChance(0.34F),
                             BLACK_SUCUPIRA_TREE.withChance(0.3F), MANGABA_TREE.withChance(0.3F), JENIPAPO_TREE.withChance(0.3F),
                             YELLOW_MOMBIN_TREE.withChance(0.2F)), SOMBREIRO_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
@@ -1444,8 +1387,7 @@ public abstract class TreeFeatures implements IFeatureConfig {
                     .configure(new AtSurfaceWithExtraConfig(3, 0.1F, 1))));
     public static final ConfiguredFeature<?, ?> PARANA_PINE_TREES = register("parana_pine_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(PARANA_PINE_TREE_YOUNG.withChance(0.2F),
-                    PARANA_PINE_TREE.withChance(0.4F), PARANA_PINE_TREE_VINE.withChance(0.00167F), PARANA_PINE_TREE_VINE2.withChance(0.0027F),
-                    PARANA_PINE_TREE_YOUNG_VINE.withChance(0.00537F)), PARANA_PINE_TREE2))
+                    PARANA_PINE_TREE.withChance(0.4F)), PARANA_PINE_TREE2))
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(40, 0.4F, 1))));
     public static final ConfiguredFeature<?, ?> ARAUCARIA_FOREST_TREES = register("araucaria_forest_trees",
@@ -1453,7 +1395,6 @@ public abstract class TreeFeatures implements IFeatureConfig {
                             BRAZILLIAN_SASSAFRAS_FANCY_TREE.withChance(0.2F), IMBUIA_TREE.withChance(0.2F), YERBA_MATE_FANCY_TREE.withChance(0.2F),
                             YERBA_MATE_TREE.withChance(0.2F), XAXIM_TREE.withChance(0.2F), PODOCARPUS_LAMBERTII_TREE.withChance(0.2F),
                             PODOCARPUS_LAMBERTII_BIG_TREE.withChance(0.2F), BRACATINGA_TREE.withChance(0.2F), PODOCARPUS_LAMBERTII_FANCY_TREE.withChance(0.2F),
-                            IMBUIA_FANCY_TREE_VINE.withChance(0.2F), BRAZILLIAN_SASSAFRAS_TREE_WITH_PURPLE_PASSIONVINE.withChance(0.2F),
                             SUBTROPICAL_YELLOW_IPE_TREE.withChance(0.2F), IMBUIA_FANCY_TREE.withChance(0.2F)), ANCIENT_IMBUIA_TREE))
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                             .configure(new AtSurfaceWithExtraConfig(16, 0.1F, 1))));
@@ -1479,10 +1420,8 @@ public abstract class TreeFeatures implements IFeatureConfig {
     //Caatinga vegetation
     public static final ConfiguredFeature<?, ?> CAATINGA_TREES = register("caatinga_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(UMBU_TREE.withChance(0.2F),
-                    JUA_TREE.withChance(0.1F), JUA_TREE_WITH_PASSIONVINE.withChance(0.03F), WHITE_SILK_FLOSS_TREE.withChance(0.01F),
-                            CARNAUBA_PALM.withChance(0.2F), BLACK_SUCUPIRA_TREE.withChance(0.03F), CARNAUBA_PALM_WITH_PASSIONVINE.withChance(0.03F),
-                            BLACK_JUREMA_TREE_WITH_PASSIONVINE.withChance(0.05F), WHITE_SILK_FLOSS_BIG_TREE_PASSIONVINE.withChance(0.025F),
-                            WHITE_SILK_FLOSS_TREE_PASSIONVINE.withChance(0.045F), WHITE_SILK_FLOSS_BIG_TREE.withChance(0.0198F),
+                    JUA_TREE.withChance(0.1F), WHITE_SILK_FLOSS_TREE.withChance(0.01F),
+                            CARNAUBA_PALM.withChance(0.2F), BLACK_SUCUPIRA_TREE.withChance(0.03F),WHITE_SILK_FLOSS_BIG_TREE.withChance(0.0198F),
                             WHITE_IPE_TREE.withChance(0.1F), OITICICA_TREE.withChance(0.172F),
                             BRAZILLIAN_TIGERWOOD_TREE.withChance(0.05F),
                             BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.076F)), BLACK_JUREMA_TREE))
@@ -1496,11 +1435,10 @@ public abstract class TreeFeatures implements IFeatureConfig {
     //Restinga vegetation
     public static final ConfiguredFeature<?, ?> RESTINGA_TREES = register("restinga_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(MANGABA_TREE.withChance(0.2F),
-                            CECROPIA_TREE.withChance(0.2F), CECROPIA_WITH_CAATINGA_PASSIONVINE.withChance(0.0083F), YELLOW_MOMBIN_TREE.withChance(0.2F),
-                            MONKEY_CAJARANA_TREE1.withChance(0.2F), JUA_TREE.withChance(0.089F), JUA_TREE_WITH_PASSIONVINE.withChance(0.0079F),
+                            CECROPIA_TREE.withChance(0.2F), YELLOW_MOMBIN_TREE.withChance(0.2F),
+                            MONKEY_CAJARANA_TREE1.withChance(0.2F), JUA_TREE.withChance(0.089F),
                             MONKEY_CAJARANA_TREE2.withChance(0.2F), BRAZILWOOD_TREE.withChance(0.2F), BRAZILWOOD_FANCY_TREE.withChance(0.2F),
-                            JENIPAPO_TREE.withChance(0.2F), BLACK_SUCUPIRA_TREE.withChance(0.2F), CASHEW_TREE_WITH_PASSIONVINE.withChance(0.02F),
-                            YELLOW_MOMBIN_TREE_WITH_VINE.withChance(0.015F), MANGABA_TREE_WITH_VINE.withChance(0.015F),
+                            JENIPAPO_TREE.withChance(0.2F), BLACK_SUCUPIRA_TREE.withChance(0.2F),
                             SAPUCAIA_TREE1.withChance(0.08F), OITICICA_TREE.withChance(0.089F), OITI_TREE.withChance(0.2F),
                             OITI_FANCY_TREE.withChance(0.2F), BIG_OITI_TREE.withChance(0.2F), CASHEW_SHRUB.withChance(0.2F)), MEGA_CASHEW_TREE))
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
@@ -1541,20 +1479,17 @@ public abstract class TreeFeatures implements IFeatureConfig {
     public static final ConfiguredFeature<?, ?> CERRADO_FRUIT_TREES = register("cerrado_fruit_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(MANGABA_TREE.withChance(0.1985F),
                             CERRADO_CAGAITA_TREE.withChance(0.1895F), YELLOW_MOMBIN_TREE.withChance(0.13F), JENIPAPO_TREE.withChance(0.2F),
-                            YELLOW_MOMBIN_TREE_WITH_VINE.withChance(0.0095F), PEQUI_TREE.withChance(0.35F), MANGABA_TREE_WITH_VINE.withChance(0.0003F),
-                            WOLF_APPLE_TREE_WITH_VINE.withChance(0.0025F), PEQUI_TREE_WITH_VINE.withChance(0.0005F), CECROPIA_TREE.withChance(0.08F),
-                            CECROPIA_WITH_CAATINGA_PASSIONVINE.withChance(0.0003F), DRY_SAPUCAIA_TREE1.withChance(0.098F)),
+                            PEQUI_TREE.withChance(0.35F), CECROPIA_TREE.withChance(0.08F), DRY_SAPUCAIA_TREE1.withChance(0.098F)),
                             WOLF_APPLE_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(0, 0.3F, 2))));
     public static final ConfiguredFeature<?, ?> CERRADO_PALM_TREES = register("cerrado_palm_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(QUEEN_PALM.withChance(0.5F),
-                            JELLY_PALM.withChance(0.2F), JELLY_PALM_CAATINGA_PASSIONFLOWER.withChance(0.03F)),
-                            BURITI_PALM)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
+                            JELLY_PALM.withChance(0.2F)), BURITI_PALM)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(0, 0.1F, 1))));
     public static final ConfiguredFeature<?, ?> CERRADO_TREES = register("cerrado_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(BLACK_SUCUPIRA_TREE.withChance(0.8F),
                     BLACK_SUCUPIRA_TREE_WITH_PASSIONFRUIT.withChance(0.0004F), BRAZILLIAN_TIGERWOOD_TREE.withChance(0.35F),
-                    BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.6F), PINK_SILK_FLOSS_TREE_WITH_PASSIONVINE.withChance(0.00054F)),
+                    BRAZILLIAN_TIGERWOOD_FANCY_TREE.withChance(0.6F)),
                     PINK_SILK_FLOSS_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(0, 0.1F, 1))));
 

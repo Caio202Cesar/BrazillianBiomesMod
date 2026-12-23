@@ -146,9 +146,9 @@ public class ModFeatures implements IFeatureConfig {
 
     public static final class Placements {
         public static final DutchmanPipeVineDecorator DUTCHMAN_PIPE_VINE_PLACEMENT = new DutchmanPipeVineDecorator(0.15F);
-        public static final PurplePassionFruitVineDecorator PURPLE_PASSION_FRUIT_PLACEMENT = new PurplePassionFruitVineDecorator(0.15F);
+        public static final PurplePassionFruitVineDecorator PURPLE_PASSION_FRUIT_PLACEMENT = new PurplePassionFruitVineDecorator(0.05F);
         public static final PassionFruitVineDecorator PASSION_FRUIT_PLACEMENT = new PassionFruitVineDecorator(0.15F);
-        public static final CaatingaPassionFruitVineDecorator CAATINGA_PASSION_FRUIT_PLACEMENT = new CaatingaPassionFruitVineDecorator(0.15F);
+        public static final CaatingaPassionFruitVineDecorator CAATINGA_PASSION_FRUIT_PLACEMENT = new CaatingaPassionFruitVineDecorator(0.05F);
     }
 
     public static final class States {
