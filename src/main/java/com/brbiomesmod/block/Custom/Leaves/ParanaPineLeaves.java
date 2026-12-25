@@ -5,6 +5,8 @@ import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caioclimates.Seasons.Season;import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
+import net.minecraft.entity.item.ItemEntity;
+import net.minecraft.item.Item;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockReader;
@@ -18,21 +20,32 @@ import java.util.function.BiPredicate;
 import java.util.function.Supplier;
 
 public class ParanaPineLeaves extends LeavesBlock implements IForgeShearable {
-    private final Supplier<Block> nextStage;
+    private final Supplier<Block> fruitingStage;
+    private final Supplier<Block> normalStage;
+    private final Supplier<Item> fruitItem;
     private final Supplier<Block> leafBurning;
     private final BiPredicate<ServerWorld, BlockPos> winterDamageZone;
     private final SummerHeat minSummerHeat;
     private final SummerHeat maxSummerHeat;
+    private final boolean doesDropFruit;
 
-    public ParanaPineLeaves(Properties properties, Supplier<Block> nextStage, Supplier<Block> leafBurning,
+    public ParanaPineLeaves(Properties properties,
+                            Supplier<Block> fruitingStage, Supplier<Block> normalStage,
+                            Supplier<Item> fruitItem,
+                            Supplier<Block> leafBurning,
                             BiPredicate<ServerWorld, BlockPos> winterDamageZone,
-                            SummerHeat minSummerHeat, SummerHeat maxSummerHeat) {
+                            SummerHeat minSummerHeat, SummerHeat maxSummerHeat,
+                            boolean doesDropFruit) {
         super(properties);
-        this.nextStage = nextStage;
+        this.fruitingStage = fruitingStage;
+        this.normalStage = normalStage;
+        this.fruitItem = fruitItem;
         this.leafBurning = leafBurning;
         this.winterDamageZone = winterDamageZone;
         this.minSummerHeat = minSummerHeat;
         this.maxSummerHeat = maxSummerHeat;
+        this.doesDropFruit = doesDropFruit;
+
     }
 
 
@@ -66,13 +79,34 @@ public class ParanaPineLeaves extends LeavesBlock implements IForgeShearable {
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-        if ("SUMMER".equals(currentSeason) && nextStage != null && random.nextInt(250) == 0) {
+        if (normalStage == state && fruitingStage != null && random.nextInt(250) == 0) {
 
-        BlockState newState = nextStage.get().getDefaultState()
-                .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+            BlockState newState = fruitingStage.get().getDefaultState()
+                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
+        }
 
+
+        if (fruitingStage == state && normalStage != null && random.nextInt(250) == 0) {
+
+            BlockState newState = normalStage.get().getDefaultState()
+                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+            worldIn.setBlockState(pos, newState, 2);
+            if (doesDropFruit && fruitItem != null) {
+                Item item = fruitItem.get();
+
+                ItemEntity itemEntity = new ItemEntity(
+                        worldIn,
+                        pos.getX() + 0.5,
+                        pos.getY() + 1,
+                        pos.getZ() + 0.5,
+                        item.getDefaultInstance()
+                );
+
+                worldIn.addEntity(itemEntity);
+            }
         }
 
         boolean nether = biome.getCategory() == Biome.Category.NETHER;

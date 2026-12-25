@@ -14,6 +14,7 @@ import com.brbiomesmod.item.ModItemGroup;
 import com.brbiomesmod.item.ModItems;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TropicalSubtropicalDeciduousBranches;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TropicalSubtropicalDeciduousLeaves;
@@ -1306,11 +1307,18 @@ public class TreesGroup {
             () -> new ParanaPineLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     TreesGroup.PARANA_PINE_FRUITING_LEAVES,
+                    null,
                     ModBlocks.SCORCHED_CONIFER_LEAVES,
-                    ));
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 8,
+                    SummerHeat.COOLER, SummerHeat.HOT, false));
     public static final RegistryObject<Block> PARANA_PINE_FRUITING_LEAVES = registerBlock("parana_pine_fruiting_leaves",
-            () -> new ParanaPineFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreesGroup.PARANA_PINE_LEAVES));
+            () -> new ParanaPineLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreesGroup.PARANA_PINE_LEAVES,
+                    ModItems.PARANA_PINE_CONE,
+                    ModBlocks.SCORCHED_CONIFER_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 8,
+                    SummerHeat.COOLER, SummerHeat.HOT, false));
     public static final RegistryObject<Block> PARANA_PINE_SAPLING = registerBlock("parana_pine_sapling",
             ParanaPineSapling::new);
     @SuppressWarnings("deprecation")
