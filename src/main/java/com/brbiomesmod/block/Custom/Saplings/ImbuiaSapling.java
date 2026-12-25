@@ -78,25 +78,7 @@ public class ImbuiaSapling extends SaplingBlock {
         }
     }
 
-    private boolean isProtectedByLeaves(ServerWorld world, BlockPos pos) {
 
-        BlockPos.Mutable mutable = new BlockPos.Mutable();
-
-        for (int y = pos.getY() + 1; y < world.getHeight(); y++) {
-            mutable.setPos(pos.getX(), y, pos.getZ());
-            BlockState state = world.getBlockState(mutable);
-
-            if (state.getBlock() instanceof LeavesBlock) {
-                return true; // Found canopy → protected
-            }
-
-            if (world.canSeeSky(mutable)) {
-                return false; // Open sky → not protected
-            }
-        }
-
-        return false;
-    }
 
     @Override
     public boolean canGrow(IBlockReader worldIn, BlockPos pos, BlockState state, boolean isClient) {
@@ -162,7 +144,7 @@ public class ImbuiaSapling extends SaplingBlock {
 
             if(!isProtectedByLeaves((ServerWorld) worldIn, pos)) {
                 player.sendMessage(
-                        new StringTextComponent("This sapling needs shadowy under a canopy to thrive."),
+                        new StringTextComponent("This sapling needs shadow under a canopy to thrive."),
                         player.getUniqueID()
                 );
                 return ActionResultType.SUCCESS;
